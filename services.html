@@ -1,0 +1,1466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- ============================================
+         Suraksha Security Services
+         Services Page - services.html
+         ============================================ -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    
+    <!-- SEO Meta Tags -->
+    <title>Our Services | Suraksha Security Services - Security Guards, Bouncers, Event Security</title>
+    <meta name="description" content="Professional security services in Jammu - Security Guards, Bouncers, Event Security, Corporate Security, Night Guards, House & Society Security. 24/7 protection for all your needs.">
+    <meta name="keywords" content="security guards jammu, bouncers for hire, event security services, corporate security, night guards, residential security, industrial security, society security jammu, suraksha security">
+    <meta name="author" content="Suraksha Security Services">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph / Social Media -->
+    <meta property="og:title" content="Our Services | Suraksha Security Services">
+    <meta property="og:description" content="Professional security guards, bouncers, and event security services in Jammu & Kashmir.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.surakshasecurity.in/services.html">
+    <meta property="og:image" content="images/logo.png">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://www.surakshasecurity.in/services.html">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="images/logo.png">
+    <link rel="apple-touch-icon" href="images/logo.png">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- Page Specific Styles -->
+    <style>
+        /* ==================== SERVICE PAGE SPECIFIC STYLES ==================== */
+        
+        /* Logo Image Styles */
+        .logo-img {
+            width: 50px;
+            height: 50px;
+            object-fit: contain;
+            margin-right: 0.75rem;
+        }
+        
+        .footer-logo-img {
+            width: 50px;
+            height: 50px;
+            object-fit: contain;
+            margin-bottom: 1rem;
+        }
+        
+        /* Quick Service Grid */
+        .quick-service-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 1.5rem 1rem;
+            background: var(--light-gray);
+            border-radius: 12px;
+            text-align: center;
+            transition: all 0.3s ease;
+            border: 2px solid transparent;
+            text-decoration: none;
+        }
+        
+        .quick-service-item:hover {
+            background: var(--white);
+            border-color: var(--accent-yellow);
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+        
+        .quick-icon {
+            width: 60px;
+            height: 60px;
+            background: var(--gradient-primary);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            color: var(--accent-yellow);
+            margin-bottom: 0.75rem;
+            transition: all 0.3s ease;
+        }
+        
+        .quick-service-item:hover .quick-icon {
+            background: var(--gradient-accent);
+            color: var(--primary-dark);
+            transform: scale(1.1);
+        }
+        
+        .quick-service-item span {
+            font-weight: 500;
+            color: var(--primary-dark);
+            font-size: 0.9rem;
+        }
+        
+        /* Service Detail Images */
+        .service-image-wrapper {
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+            position: relative;
+            height: 450px;
+            background: var(--light-gray);
+        }
+        
+        .service-image-wrapper img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.5s ease;
+        }
+        
+        .service-image-wrapper:hover img {
+            transform: scale(1.05);
+        }
+        
+        .service-image-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(to bottom, transparent 0%, rgba(10, 22, 40, 0.3) 100%);
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+        
+        .service-image-wrapper:hover .service-image-overlay {
+            opacity: 1;
+        }
+        
+        /* Service Badge */
+        .service-badge {
+            position: absolute;
+            bottom: -20px;
+            right: -20px;
+            background: var(--gradient-accent);
+            padding: 1.5rem;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(255,193,7,0.3);
+            z-index: 10;
+        }
+        
+        .service-badge i {
+            font-size: 1.5rem;
+            color: var(--primary-dark);
+            display: block;
+            margin-bottom: 0.5rem;
+        }
+        
+        .service-badge span {
+            font-weight: 700;
+            color: var(--primary-dark);
+            font-size: 0.875rem;
+        }
+        
+        /* Event Tags */
+        .event-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: var(--light-gray);
+            padding: 0.5rem 1rem;
+            border-radius: 25px;
+            font-size: 0.875rem;
+            color: var(--text-dark);
+            transition: all 0.3s ease;
+            cursor: default;
+        }
+        
+        .event-tag i {
+            color: var(--accent-gold);
+        }
+        
+        .event-tag:hover {
+            background: var(--gradient-accent);
+            color: var(--primary-dark);
+            transform: translateY(-2px);
+        }
+        
+        .event-tag:hover i {
+            color: var(--primary-dark);
+        }
+        
+        /* CCTV Promo Section */
+        .cctv-promo {
+            background: var(--gradient-primary);
+            padding: 4rem 0;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .cctv-promo::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: repeating-linear-gradient(
+                45deg,
+                transparent,
+                transparent 10px,
+                rgba(255,255,255,0.03) 10px,
+                rgba(255,255,255,0.03) 20px
+            );
+        }
+        
+        .promo-content {
+            display: grid;
+            grid-template-columns: auto 1fr auto;
+            gap: 2rem;
+            align-items: center;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .promo-icon {
+            width: 80px;
+            height: 80px;
+            background: var(--accent-yellow);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2.5rem;
+            color: var(--primary-dark);
+            flex-shrink: 0;
+            animation: pulse 2s infinite;
+        }
+        
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+        
+        .promo-text h2 {
+            font-family: var(--font-heading);
+            font-size: 2rem;
+            color: var(--white);
+            margin-bottom: 0.75rem;
+        }
+        
+        .promo-text p {
+            color: rgba(255,255,255,0.9);
+            margin-bottom: 1rem;
+            line-height: 1.7;
+        }
+        
+        .promo-features {
+            display: flex;
+            gap: 1.5rem;
+            flex-wrap: wrap;
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        
+        .promo-features li {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: var(--accent-yellow);
+            font-weight: 500;
+        }
+        
+        .promo-features i {
+            color: var(--accent-yellow);
+        }
+        
+        .promo-cta {
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+        }
+        
+        /* Process Steps */
+        .process-step {
+            text-align: center;
+            position: relative;
+        }
+        
+        .step-number {
+            width: 60px;
+            height: 60px;
+            background: var(--gradient-accent);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1.5rem;
+            font-family: var(--font-heading);
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary-dark);
+            box-shadow: 0 5px 15px rgba(255,193,7,0.3);
+        }
+        
+        .step-icon {
+            width: 80px;
+            height: 80px;
+            background: var(--light-gray);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1rem;
+            font-size: 2rem;
+            color: var(--primary-blue);
+            transition: all 0.3s ease;
+        }
+        
+        .process-step:hover .step-icon {
+            background: var(--gradient-primary);
+            color: var(--accent-yellow);
+            transform: scale(1.1) rotate(5deg);
+        }
+        
+        .step-line {
+            position: absolute;
+            top: 30px;
+            right: -50%;
+            width: 100%;
+            height: 2px;
+            background: linear-gradient(to right, var(--accent-gold), transparent);
+            z-index: -1;
+        }
+        
+        .process-step:last-child .step-line {
+            display: none;
+        }
+        
+        /* FAQ Styles */
+        .faq-item {
+            background: white;
+            border-radius: 12px;
+            margin-bottom: 1rem;
+            overflow: hidden;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            transition: all 0.3s ease;
+        }
+        
+        .faq-item:hover {
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+        
+        .faq-question {
+            padding: 1.25rem 1.5rem;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-weight: 600;
+            color: var(--primary-dark);
+            user-select: none;
+        }
+        
+        .faq-question:hover {
+            color: var(--primary-blue);
+        }
+        
+        .faq-question i {
+            transition: transform 0.3s ease;
+            color: var(--accent-gold);
+        }
+        
+        .faq-answer {
+            padding: 0 1.5rem;
+            max-height: 0;
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+        
+        .faq-answer p {
+            padding-bottom: 1.25rem;
+            color: var(--text-light);
+            line-height: 1.7;
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 1024px) {
+            .services-quick-grid {
+                grid-template-columns: repeat(3, 1fr) !important;
+            }
+            
+            .service-image-wrapper {
+                height: 380px;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .logo-img {
+                width: 40px;
+                height: 40px;
+            }
+            
+            .services-quick-grid {
+                grid-template-columns: repeat(2, 1fr) !important;
+            }
+            
+            .service-detail-card {
+                grid-template-columns: 1fr !important;
+                gap: 2rem !important;
+            }
+            
+            .service-image-wrapper {
+                height: 320px;
+            }
+            
+            .service-badge {
+                position: static !important;
+                margin-top: 1rem;
+                display: inline-block;
+            }
+            
+            .types-grid,
+            .corporate-list,
+            .residential-grid {
+                grid-template-columns: 1fr !important;
+            }
+            
+            .service-features {
+                grid-template-columns: 1fr !important;
+            }
+            
+            .process-grid {
+                grid-template-columns: 1fr !important;
+            }
+            
+            .step-line {
+                display: none !important;
+            }
+            
+            .promo-content {
+                grid-template-columns: 1fr !important;
+                text-align: center;
+            }
+            
+            .promo-icon {
+                margin: 0 auto 1.5rem !important;
+            }
+            
+            .promo-features {
+                justify-content: center;
+            }
+            
+            .promo-cta {
+                align-items: center;
+            }
+            
+            .promo-text h2 {
+                font-size: 1.5rem;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .services-quick-grid {
+                grid-template-columns: 1fr !important;
+            }
+            
+            .service-actions {
+                flex-direction: column;
+            }
+            
+            .service-actions .btn {
+                width: 100%;
+                justify-content: center;
+            }
+            
+            .event-types {
+                justify-content: center;
+            }
+            
+            .service-image-wrapper {
+                height: 280px;
+            }
+        }
+    </style>
+</head>
+<body>
+    
+    <!-- ==================== TOP BAR ==================== -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="top-bar-content">
+                <div class="top-bar-left">
+                    <span><i class="fas fa-clock"></i> 24x7 Security Services Available</span>
+                    <span><i class="fas fa-map-marker-alt"></i> Gangyal, Jammu, J&K</span>
+                </div>
+                <div class="top-bar-right">
+                    <a href="tel:+918899254163"><i class="fas fa-phone-alt"></i> +91 88992 54163</a>
+                    <a href="mailto:surakshass2024@gmail.com"><i class="fas fa-envelope"></i> surakshass2024@gmail.com</a>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/surakshss2024?igsh=cTE2YmU5dm90cDJu&utm_source=qr" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://wa.me/918899254163" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- ==================== HEADER / NAVIGATION ==================== -->
+    <header class="header" id="header">
+        <div class="container">
+            <nav class="navbar">
+                <!-- Logo with Image -->
+                <a href="index.html" class="logo">
+                    <img src="images/logo.png" alt="Suraksha Security Logo" class="logo-img">
+                    <div class="logo-text">
+                        <span class="logo-main">Suraksha</span>
+                        <span class="logo-sub">Security Services</span>
+                    </div>
+                </a>
+                
+                <!-- Navigation Menu -->
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About Us</a></li>
+                    <li><a href="services.html" class="nav-link active">Services</a></li>
+                    <li><a href="cctv.html" class="nav-link">CCTV Solutions</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+                
+                <!-- CTA Button -->
+                <a href="contact.html" class="nav-cta">
+                    <i class="fas fa-phone-alt"></i> Get a Quote
+                </a>
+                
+                <!-- Mobile Menu Toggle -->
+                <div class="hamburger" id="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+    
+    <!-- ==================== PAGE HEADER ==================== -->
+    <section class="page-header">
+        <div class="page-header-content">
+            <div class="container">
+                <h1>Our <span>Services</span></h1>
+                <p style="max-width: 600px; margin: 1rem auto 0; opacity: 0.9;">
+                    Comprehensive security solutions tailored to protect your people, property, and peace of mind
+                </p>
+                <nav class="breadcrumb" style="margin-top: 1.5rem;">
+                    <a href="index.html">Home</a>
+                    <i class="fas fa-chevron-right"></i>
+                    <span>Services</span>
+                </nav>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ==================== SERVICES OVERVIEW ==================== -->
+    <section class="services-overview" style="padding: 4rem 0; background: var(--white);">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-tag">
+                    <span>What We Offer</span>
+                </div>
+                <h2 class="section-title">Professional <span>Security Services</span></h2>
+                <p class="section-subtitle">
+                    From trained security guards to specialized event security, we provide end-to-end 
+                    protection services for residential, commercial, and industrial clients.
+                </p>
+            </div>
+            
+            <div class="services-quick-grid" style="display: grid; grid-template-columns: repeat(6, 1fr); gap: 1.5rem; margin-top: 3rem;">
+                <a href="#security-guards" class="quick-service-item">
+                    <div class="quick-icon"><i class="fas fa-user-shield"></i></div>
+                    <span>Security Guards</span>
+                </a>
+                <a href="#bouncers" class="quick-service-item">
+                    <div class="quick-icon"><i class="fas fa-dumbbell"></i></div>
+                    <span>Bouncers</span>
+                </a>
+                <a href="#corporate" class="quick-service-item">
+                    <div class="quick-icon"><i class="fas fa-building"></i></div>
+                    <span>Corporate Security</span>
+                </a>
+                <a href="#night-guards" class="quick-service-item">
+                    <div class="quick-icon"><i class="fas fa-moon"></i></div>
+                    <span>Night Guards</span>
+                </a>
+                <a href="#house-security" class="quick-service-item">
+                    <div class="quick-icon"><i class="fas fa-home"></i></div>
+                    <span>House Security</span>
+                </a>
+                <a href="cctv.html" class="quick-service-item">
+                    <div class="quick-icon"><i class="fas fa-video"></i></div>
+                    <span>CCTV Solutions</span>
+                </a>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ==================== SERVICE 1: SECURITY GUARDS ==================== -->
+    <section class="service-detail-section" id="security-guards" style="padding: 5rem 0; background: var(--light-gray);">
+        <div class="container">
+            <div class="service-detail-card" style="display: grid; grid-template-columns: 1fr 1.5fr; gap: 4rem; align-items: center;">
+                <!-- Service Image - USING YOUR LOCAL IMAGE -->
+                <div class="service-detail-image" style="position: relative;">
+                    <div class="service-image-wrapper">
+                        <!-- This will use your local image from laptop -->
+                        <img src="images/security-guards.png" 
+                             alt="Professional Security Guard Service in Jammu" 
+                             onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1582213782179-e0d53f98f2ca?w=800&auto=format&fit=crop&q=80';">
+                        <div class="service-image-overlay"></div>
+                    </div>
+                    <div class="service-badge">
+                        <i class="fas fa-star"></i>
+                        <span>Most Popular</span>
+                    </div>
+                </div>
+                
+                <!-- Service Content -->
+                <div class="service-detail-content">
+                    <div class="section-tag">
+                        <span>Service 01</span>
+                    </div>
+                    <h2 style="font-family: var(--font-heading); font-size: 2.5rem; color: var(--primary-dark); margin-bottom: 1.5rem; display: flex; align-items: center; gap: 1rem;">
+                        <i class="fas fa-user-shield" style="color: var(--accent-yellow);"></i>
+                        Security Guards
+                    </h2>
+                    <p style="font-size: 1.1rem; color: var(--text-dark); margin-bottom: 1.5rem; line-height: 1.8;">
+                        Our professional security guards are the backbone of our services. Rigorously trained, 
+                        thoroughly verified, and impeccably disciplined, they provide round-the-clock protection 
+                        for all types of premises.
+                    </p>
+                    
+                    <div class="service-types" style="margin-bottom: 2rem;">
+                        <h4 style="font-weight: 600; color: var(--primary-dark); margin-bottom: 1rem;">We Provide Security Guards For:</h4>
+                        <div class="types-grid" style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem;">
+                            <div class="type-item" style="background: white; padding: 1.25rem; border-radius: 8px; text-align: center; box-shadow: 0 2px 10px rgba(0,0,0,0.05);">
+                                <i class="fas fa-home" style="font-size: 1.5rem; color: var(--accent-gold); margin-bottom: 0.5rem; display: block;"></i>
+                                <strong style="color: var(--primary-dark); display: block;">Residential</strong>
+                                <span style="font-size: 0.8rem; color: var(--text-light);">Homes & Villas</span>
+                            </div>
+                            <div class="type-item" style="background: white; padding: 1.25rem; border-radius: 8px; text-align: center; box-shadow: 0 2px 10px rgba(0,0,0,0.05);">
+                                <i class="fas fa-store" style="font-size: 1.5rem; color: var(--accent-gold); margin-bottom: 0.5rem; display: block;"></i>
+                                <strong style="color: var(--primary-dark); display: block;">Commercial</strong>
+                                <span style="font-size: 0.8rem; color: var(--text-light);">Shops & Offices</span>
+                            </div>
+                            <div class="type-item" style="background: white; padding: 1.25rem; border-radius: 8px; text-align: center; box-shadow: 0 2px 10px rgba(0,0,0,0.05);">
+                                <i class="fas fa-industry" style="font-size: 1.5rem; color: var(--accent-gold); margin-bottom: 0.5rem; display: block;"></i>
+                                <strong style="color: var(--primary-dark); display: block;">Industrial</strong>
+                                <span style="font-size: 0.8rem; color: var(--text-light);">Factories & Plants</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="service-features" style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.75rem; margin-bottom: 2rem;">
+                        <div class="feature-item" style="display: flex; align-items: center; gap: 0.5rem;">
+                            <i class="fas fa-check-circle" style="color: var(--success);"></i>
+                            <span>Background Verified Guards</span>
+                        </div>
+                        <div class="feature-item" style="display: flex; align-items: center; gap: 0.5rem;">
+                            <i class="fas fa-check-circle" style="color: var(--success);"></i>
+                            <span>Uniformed & Professional</span>
+                        </div>
+                        <div class="feature-item" style="display: flex; align-items: center; gap: 0.5rem;">
+                            <i class="fas fa-check-circle" style="color: var(--success);"></i>
+                            <span>24/7 Duty Coverage</span>
+                        </div>
+                        <div class="feature-item" style="display: flex; align-items: center; gap: 0.5rem;">
+                            <i class="fas fa-check-circle" style="color: var(--success);"></i>
+                            <span>Regular Shift Rotation</span>
+                        </div>
+                        <div class="feature-item" style="display: flex; align-items: center; gap: 0.5rem;">
+                            <i class="fas fa-check-circle" style="color: var(--success);"></i>
+                            <span>Daily Reporting & Logs</span>
+                        </div>
+                        <div class="feature-item" style="display: flex; align-items: center; gap: 0.5rem;">
+                            <i class="fas fa-check-circle" style="color: var(--success);"></i>
+                            <span>Emergency Response Trained</span>
+                        </div>
+                        <div class="feature-item" style="display: flex; align-items: center; gap: 0.5rem;">
+                            <i class="fas fa-check-circle" style="color: var(--success);"></i>
+                            <span>Access Control Management</span>
+                        </div>
+                        <div class="feature-item" style="display: flex; align-items: center; gap: 0.5rem;">
+                            <i class="fas fa-check-circle" style="color: var(--success);"></i>
+                            <span>Visitor Management</span>
+                        </div>
+                    </div>
+                    
+                    <div class="service-actions" style="display: flex; gap: 1rem; flex-wrap: wrap;">
+                        <a href="contact.html" class="btn btn-primary">
+                            <i class="fas fa-file-alt"></i> Get Quote
+                        </a>
+                        <a href="tel:+918899254163" class="btn btn-secondary" style="background: var(--primary-dark); color: white; border-color: var(--primary-dark);">
+                            <i class="fas fa-phone-alt"></i> Call Now
+                        </a>
+                        <a href="https://wa.me/918899254163?text=Hi, I need information about Security Guard services." target="_blank" class="btn" style="background: #25d366; color: white; border-color: #25d366;">
+                            <i class="fab fa-whatsapp"></i> WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ==================== SERVICE 2: BOUNCERS & EVENT SECURITY ==================== -->
+    <section class="service-detail-section" id="bouncers" style="padding: 5rem 0; background: var(--white);">
+        <div class="container">
+            <div class="service-detail-card" style="display: grid; grid-template-columns: 1.5fr 1fr; gap: 4rem; align-items: center;">
+                <!-- Service Content -->
+                <div class="service-detail-content">
+                    <div class="section-tag">
+                        <span>Service 02</span>
+                    </div>
+                    <h2 style="font-family: var(--font-heading); font-size: 2.5rem; color: var(--primary-dark); margin-bottom: 1.5rem; display: flex; align-items: center; gap: 1rem;">
+                        <i class="fas fa-dumbbell" style="color: var(--accent-yellow);"></i>
+                        Bouncers & Event Security
+                    </h2>
+                    <p style="font-size: 1.1rem; color: var(--text-dark); margin-bottom: 1.5rem; line-height: 1.8;">
+                        Make your events safe and hassle-free with our professional bouncers and event security 
+                        team. From intimate gatherings to large-scale events, we ensure smooth operations and 
+                        complete crowd management.
+                    </p>
+                    
+                    <div class="service-types" style="margin-bottom: 2rem;">
+                        <h4 style="font-weight: 600; color: var(--primary-dark); margin-bottom: 1rem;">Perfect For:</h4>
+                        <div class="event-types" style="display: flex; flex-wrap: wrap; gap: 0.75rem;">
+                            <span class="event-tag"><i class="fas fa-glass-cheers"></i> Weddings</span>
+                            <span class="event-tag"><i class="fas fa-birthday-cake"></i> Parties</span>
+                            <span class="event-tag"><i class="fas fa-music"></i> Concerts</span>
+                            <span class="event-tag"><i class="fas fa-briefcase"></i> Corporate Events</span>
+                            <span class="event-tag"><i class="fas fa-film"></i> Film Shoots</span>
+                            <span class="event-tag"><i class="fas fa-futbol"></i> Sports Events</span>
+                            <span class="event-tag"><i class="fas fa-store"></i> Exhibitions</span>
+                            <span class="event-tag"><i class="fas fa-microphone"></i> VIP Functions</span>
+                        </div>
+                    </div>
+                    
+                    <div class="service-features" style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.75rem; margin-bottom: 2rem;">
+                        <div class="feature-item" style="display: flex; align-items: center; gap: 0.5rem;">
+                            <i class="fas fa-check-circle" style="color: var(--success);"></i>
+                            <span>Physically Fit Personnel</span>
+                        </div>
+                        <div class="feature-item" style="display: flex; align-items: center; gap: 0.5rem;">
+                            <i class="fas fa-check-circle" style="color: var(--success);"></i>
+                            <span>Crowd Control Expertise</span>
+                        </div>
+                        <div class="feature-item" style="display: flex; align-items: center; gap: 0.5rem;">
+                            <i class="fas fa-check-circle" style="color: var(--success);"></i>
+                            <span>Entry Point Management</span>
+                        </div>
+                        <div class="feature-item" style="display: flex; align-items: center; gap: 0.5rem;">
+                            <i class="fas fa-check-circle" style="color: var(--success);"></i>
+                            <span>VIP Protection</span>
+                        </div>
+                        <div class="feature-item" style="display: flex; align-items: center; gap: 0.5rem;">
+                            <i class="fas fa-check-circle" style="color: var(--success);"></i>
+                            <span>Conflict Resolution Skills</span>
+                        </div>
+                        <div class="feature-item" style="display: flex; align-items: center; gap: 0.5rem;">
+                            <i class="fas fa-check-circle" style="color: var(--success);"></i>
+                            <span>Professional Appearance</span>
+                        </div>
+                        <div class="feature-item" style="display: flex; align-items: center; gap: 0.5rem;">
+                            <i class="fas fa-check-circle" style="color: var(--success);"></i>
+                            <span>Parking Management</span>
+                        </div>
+                        <div class="feature-item" style="display: flex; align-items: center; gap: 0.5rem;">
+                            <i class="fas fa-check-circle" style="color: var(--success);"></i>
+                            <span>Emergency Evacuation</span>
+                        </div>
+                    </div>
+                    
+                    <div class="service-actions" style="display: flex; gap: 1rem; flex-wrap: wrap;">
+                        <a href="contact.html" class="btn btn-primary">
+                            <i class="fas fa-file-alt"></i> Book Now
+                        </a>
+                        <a href="tel:+918899254163" class="btn btn-secondary" style="background: var(--primary-dark); color: white; border-color: var(--primary-dark);">
+                            <i class="fas fa-phone-alt"></i> Call Now
+                        </a>
+                        <a href="https://wa.me/918899254163?text=Hi, I need bouncers/event security for my event." target="_blank" class="btn" style="background: #25d366; color: white; border-color: #25d366;">
+                            <i class="fab fa-whatsapp"></i> WhatsApp
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Service Image - USING YOUR LOCAL IMAGE -->
+                <div class="service-detail-image" style="position: relative;">
+                    <div class="service-image-wrapper">
+                        <!-- This will use your local image from laptop -->
+                        <img src="images/bouncer-security.png" 
+                             alt="Professional Bouncers and Event Security in Jammu" 
+                             onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1511795409834-ef04bbd61622?w=800&auto=format&fit=crop&q=80';">
+                        <div class="service-image-overlay"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Continue with remaining sections exactly as before... -->
+    <!-- I'll include the rest for completeness -->
+    
+    <!-- ==================== SERVICE 3: CORPORATE SECURITY ==================== -->
+    <section class="service-detail-section" id="corporate" style="padding: 5rem 0; background: var(--light-gray);">
+        <div class="container">
+            <div class="service-detail-card" style="display: grid; grid-template-columns: 1fr 1.5fr; gap: 4rem; align-items: center;">
+                <!-- Service Image -->
+                <div class="service-detail-image" style="position: relative;">
+                    <div class="service-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800&q=80" alt="Corporate Security Services">
+                        <div class="service-image-overlay"></div>
+                    </div>
+                </div>
+                
+                <!-- Service Content -->
+                <div class="service-detail-content">
+                    <div class="section-tag">
+                        <span>Service 03</span>
+                    </div>
+                    <h2 style="font-family: var(--font-heading); font-size: 2.5rem; color: var(--primary-dark); margin-bottom: 1.5rem; display: flex; align-items: center; gap: 1rem;">
+                        <i class="fas fa-building" style="color: var(--accent-yellow);"></i>
+                        Corporate Security
+                    </h2>
+                    <p style="font-size: 1.1rem; color: var(--text-dark); margin-bottom: 1.5rem; line-height: 1.8;">
+                        Protect your business assets, employees, and sensitive information with our comprehensive 
+                        corporate security solutions. We understand the unique security challenges faced by 
+                        modern businesses and provide tailored protection strategies.
+                    </p>
+                    
+                    <div class="service-types" style="margin-bottom: 2rem;">
+                        <h4 style="font-weight: 600; color: var(--primary-dark); margin-bottom: 1rem;">Ideal For:</h4>
+                        <div class="corporate-list" style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.75rem;">
+                            <div style="display: flex; align-items: center; gap: 0.5rem; padding: 0.75rem; background: white; border-radius: 8px;">
+                                <i class="fas fa-laptop-code" style="color: var(--accent-gold);"></i>
+                                <span>IT Companies & Tech Parks</span>
+                            </div>
+                            <div style="display: flex; align-items: center; gap: 0.5rem; padding: 0.75rem; background: white; border-radius: 8px;">
+                                <i class="fas fa-university" style="color: var(--accent-gold);"></i>
+                                <span>Banks & Financial Institutions</span>
+                            </div>
+                            <div style="display: flex; align-items: center; gap: 0.5rem; padding: 0.75rem; background: white; border-radius: 8px;">
+                                <i class="fas fa-hotel" style="color: var(--accent-gold);"></i>
+                                <span>Hotels & Hospitality</span>
+                            </div>
+                            <div style="display: flex; align-items: center; gap: 0.5rem; padding: 0.75rem; background: white; border-radius: 8px;">
+                                <i class="fas fa-hospital" style="color: var(--accent-gold);"></i>
+                                <span>Hospitals & Healthcare</span>
+                            </div>
+                            <div style="display: flex; align-items: center; gap: 0.5rem; padding: 0.75rem; background: white; border-radius: 8px;">
+                                <i class="fas fa-shopping-cart" style="color: var(--accent-gold);"></i>
+                                <span>Shopping Malls & Retail</span>
+                            </div>
+                            <div style="display: flex; align-items: center; gap: 0.5rem; padding: 0.75rem; background: white; border-radius: 8px;">
+                                <i class="fas fa-school" style="color: var(--accent-gold);"></i>
+                                <span>Schools & Educational</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="service-features" style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.75rem; margin-bottom: 2rem;">
+                        <div class="feature-item" style="display: flex; align-items: center; gap: 0.5rem;">
+                            <i class="fas fa-check-circle" style="color: var(--success);"></i>
+                            <span>Access Control Systems</span>
+                        </div>
+                        <div class="feature-item" style="display: flex; align-items: center; gap: 0.5rem;">
+                            <i class="fas fa-check-circle" style="color: var(--success);"></i>
+                            <span>Visitor Management</span>
+                        </div>
+                        <div class="feature-item" style="display: flex; align-items: center; gap: 0.5rem;">
+                            <i class="fas fa-check-circle" style="color: var(--success);"></i>
+                            <span>Reception Security</span>
+                        </div>
+                        <div class="feature-item" style="display: flex; align-items: center; gap: 0.5rem;">
+                            <i class="fas fa-check-circle" style="color: var(--success);"></i>
+                            <span>Parking Lot Security</span>
+                        </div>
+                        <div class="feature-item" style="display: flex; align-items: center; gap: 0.5rem;">
+                            <i class="fas fa-check-circle" style="color: var(--success);"></i>
+                            <span>CCTV Monitoring</span>
+                        </div>
+                        <div class="feature-item" style="display: flex; align-items: center; gap: 0.5rem;">
+                            <i class="fas fa-check-circle" style="color: var(--success);"></i>
+                            <span>Fire Safety Protocols</span>
+                        </div>
+                        <div class="feature-item" style="display: flex; align-items: center; gap: 0.5rem;">
+                            <i class="fas fa-check-circle" style="color: var(--success);"></i>
+                            <span>Asset Protection</span>
+                        </div>
+                        <div class="feature-item" style="display: flex; align-items: center; gap: 0.5rem;">
+                            <i class="fas fa-check-circle" style="color: var(--success);"></i>
+                            <span>Executive Protection</span>
+                        </div>
+                    </div>
+                    
+                    <div class="service-actions" style="display: flex; gap: 1rem; flex-wrap: wrap;">
+                        <a href="contact.html" class="btn btn-primary">
+                            <i class="fas fa-file-alt"></i> Request Consultation
+                        </a>
+                        <a href="tel:+918899254163" class="btn btn-secondary" style="background: var(--primary-dark); color: white; border-color: var(--primary-dark);">
+                            <i class="fas fa-phone-alt"></i> Call Now
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ==================== SERVICE 4: NIGHT GUARD SERVICES ==================== -->
+    <section class="service-detail-section" id="night-guards" style="padding: 5rem 0; background: var(--white);">
+        <div class="container">
+            <div class="service-detail-card" style="display: grid; grid-template-columns: 1.5fr 1fr; gap: 4rem; align-items: center;">
+                <!-- Service Content -->
+                <div class="service-detail-content">
+                    <div class="section-tag">
+                        <span>Service 04</span>
+                    </div>
+                    <h2 style="font-family: var(--font-heading); font-size: 2.5rem; color: var(--primary-dark); margin-bottom: 1.5rem; display: flex; align-items: center; gap: 1rem;">
+                        <i class="fas fa-moon" style="color: var(--accent-yellow);"></i>
+                        Night Guard Services
+                    </h2>
+                    <p style="font-size: 1.1rem; color: var(--text-dark); margin-bottom: 1.5rem; line-height: 1.8;">
+                        Crime doesn't sleep, and neither do we. Our dedicated night guard services provide 
+                        vigilant protection during the critical nighttime hours when properties are most 
+                        vulnerable. Sleep peacefully knowing your premises are secure.
+                    </p>
+                    
+                    <div class="night-shift-info" style="background: var(--primary-dark); color: white; padding: 1.5rem; border-radius: 12px; margin-bottom: 2rem;">
+                        <h4 style="display: flex; align-items: center; gap: 0.5rem; margin-bottom: 1rem;">
+                            <i class="fas fa-clock" style="color: var(--accent-yellow);"></i>
+                            Night Shift Coverage
+                        </h4>
+                        <div style="display: flex; gap: 2rem; flex-wrap: wrap;">
+                            <div>
+                                <strong style="color: var(--accent-yellow);">Evening Shift:</strong>
+                                <span> 6:00 PM - 12:00 AM</span>
+                            </div>
+                            <div>
+                                <strong style="color: var(--accent-yellow);">Night Shift:</strong>
+                                <span> 12:00 AM - 6:00 AM</span>
+                            </div>
+                            <div>
+                                <strong style="color: var(--accent-yellow);">Full Night:</strong>
+                                <span> 6:00 PM - 6:00 AM</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="service-features" style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.75rem; margin-bottom: 2rem;">
+                        <div class="feature-item" style="display: flex; align-items: center; gap: 0.5rem;">
+                            <i class="fas fa-check-circle" style="color: var(--success);"></i>
+                            <span>Regular Patrol Rounds</span>
+                        </div>
+                        <div class="feature-item" style="display: flex; align-items: center; gap: 0.5rem;">
+                            <i class="fas fa-check-circle" style="color: var(--success);"></i>
+                            <span>Torch & Safety Equipment</span>
+                        </div>
+                        <div class="feature-item" style="display: flex; align-items: center; gap: 0.5rem;">
+                            <i class="fas fa-check-circle" style="color: var(--success);"></i>
+                            <span>Incident Reporting</span>
+                        </div>
+                        <div class="feature-item" style="display: flex; align-items: center; gap: 0.5rem;">
+                            <i class="fas fa-check-circle" style="color: var(--success);"></i>
+                            <span>Emergency Contact Ready</span>
+                        </div>
+                        <div class="feature-item" style="display: flex; align-items: center; gap: 0.5rem;">
+                            <i class="fas fa-check-circle" style="color: var(--success);"></i>
+                            <span>Gate Locking/Unlocking</span>
+                        </div>
+                        <div class="feature-item" style="display: flex; align-items: center; gap: 0.5rem;">
+                            <i class="fas fa-check-circle" style="color: var(--success);"></i>
+                            <span>Alert & Vigilant Staff</span>
+                        </div>
+                    </div>
+                    
+                    <div class="service-actions" style="display: flex; gap: 1rem; flex-wrap: wrap;">
+                        <a href="contact.html" class="btn btn-primary">
+                            <i class="fas fa-file-alt"></i> Get Quote
+                        </a>
+                        <a href="tel:+918899254163" class="btn btn-secondary" style="background: var(--primary-dark); color: white; border-color: var(--primary-dark);">
+                            <i class="fas fa-phone-alt"></i> Call Now
+                        </a>
+                        <a href="https://wa.me/918899254163?text=Hi, I need Night Guard services for my property." target="_blank" class="btn" style="background: #25d366; color: white; border-color: #25d366;">
+                            <i class="fab fa-whatsapp"></i> WhatsApp
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Service Image -->
+                <div class="service-detail-image" style="position: relative;">
+                    <div class="service-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1509395062183-67c5ad6faff9?w=800&q=80" alt="Night Security Guard Services">
+                        <div class="service-image-overlay"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ==================== SERVICE 5: HOUSE & SOCIETY SECURITY ==================== -->
+    <section class="service-detail-section" id="house-security" style="padding: 5rem 0; background: var(--light-gray);">
+        <div class="container">
+            <div class="service-detail-card" style="display: grid; grid-template-columns: 1fr 1.5fr; gap: 4rem; align-items: center;">
+                <!-- Service Image -->
+                <div class="service-detail-image" style="position: relative;">
+                    <div class="service-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=800&q=80" alt="Residential and Society Security">
+                        <div class="service-image-overlay"></div>
+                    </div>
+                </div>
+                
+                <!-- Service Content -->
+                <div class="service-detail-content">
+                    <div class="section-tag">
+                        <span>Service 05</span>
+                    </div>
+                    <h2 style="font-family: var(--font-heading); font-size: 2.5rem; color: var(--primary-dark); margin-bottom: 1.5rem; display: flex; align-items: center; gap: 1rem;">
+                        <i class="fas fa-home" style="color: var(--accent-yellow);"></i>
+                        House & Society Security
+                    </h2>
+                    <p style="font-size: 1.1rem; color: var(--text-dark); margin-bottom: 1.5rem; line-height: 1.8;">
+                        Your home should be your sanctuary. Our residential security services ensure the safety 
+                        of your family, property, and peace of mind. From individual houses to large residential 
+                        societies, we provide comprehensive protection tailored to your needs.
+                    </p>
+                    
+                    <div class="service-types" style="margin-bottom: 2rem;">
+                        <h4 style="font-weight: 600; color: var(--primary-dark); margin-bottom: 1rem;">We Secure:</h4>
+                        <div class="residential-grid" style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem;">
+                            <div class="res-item" style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: white; border-radius: 8px; border-left: 3px solid var(--accent-yellow);">
+                                <i class="fas fa-house-user" style="font-size: 1.25rem; color: var(--accent-gold);"></i>
+                                <div>
+                                    <strong style="color: var(--primary-dark); display: block;">Individual Houses</strong>
+                                    <span style="font-size: 0.8rem; color: var(--text-light);">Villas, Bungalows, Kothi</span>
+                                </div>
+                            </div>
+                            <div class="res-item" style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: white; border-radius: 8px; border-left: 3px solid var(--accent-yellow);">
+                                <i class="fas fa-building" style="font-size: 1.25rem; color: var(--accent-gold);"></i>
+                                <div>
+                                    <strong style="color: var(--primary-dark); display: block;">Apartments</strong>
+                                    <span style="font-size: 0.8rem; color: var(--text-light);">Flats, Multi-story Buildings</span>
+                                </div>
+                            </div>
+                            <div class="res-item" style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: white; border-radius: 8px; border-left: 3px solid var(--accent-yellow);">
+                                <i class="fas fa-city" style="font-size: 1.25rem; color: var(--accent-gold);"></i>
+                                <div>
+                                    <strong style="color: var(--primary-dark); display: block;">Housing Societies</strong>
+                                    <span style="font-size: 0.8rem; color: var(--text-light);">Gated Communities</span>
+                                </div>
+                            </div>
+                            <div class="res-item" style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: white; border-radius: 8px; border-left: 3px solid var(--accent-yellow);">
+                                <i class="fas fa-warehouse" style="font-size: 1.25rem; color: var(--accent-gold);"></i>
+                                <div>
+                                    <strong style="color: var(--primary-dark); display: block;">Farm Houses</strong>
+                                    <span style="font-size: 0.8rem; color: var(--text-light);">Outskirt Properties</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="service-features" style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.75rem; margin-bottom: 2rem;">
+                        <div class="feature-item" style="display: flex; align-items: center; gap: 0.5rem;">
+                            <i class="fas fa-check-circle" style="color: var(--success);"></i>
+                            <span>Gate Security & Control</span>
+                        </div>
+                        <div class="feature-item" style="display: flex; align-items: center; gap: 0.5rem;">
+                            <i class="fas fa-check-circle" style="color: var(--success);"></i>
+                            <span>Visitor Verification</span>
+                        </div>
+                        <div class="feature-item" style="display: flex; align-items: center; gap: 0.5rem;">
+                            <i class="fas fa-check-circle" style="color: var(--success);"></i>
+                            <span>Perimeter Patrolling</span>
+                        </div>
+                        <div class="feature-item" style="display: flex; align-items: center; gap: 0.5rem;">
+                            <i class="fas fa-check-circle" style="color: var(--success);"></i>
+                            <span>Delivery Management</span>
+                        </div>
+                        <div class="feature-item" style="display: flex; align-items: center; gap: 0.5rem;">
+                            <i class="fas fa-check-circle" style="color: var(--success);"></i>
+                            <span>Vehicle Entry/Exit Log</span>
+                        </div>
+                        <div class="feature-item" style="display: flex; align-items: center; gap: 0.5rem;">
+                            <i class="fas fa-check-circle" style="color: var(--success);"></i>
+                            <span>Emergency Response</span>
+                        </div>
+                        <div class="feature-item" style="display: flex; align-items: center; gap: 0.5rem;">
+                            <i class="fas fa-check-circle" style="color: var(--success);"></i>
+                            <span>Domestic Help Verification</span>
+                        </div>
+                        <div class="feature-item" style="display: flex; align-items: center; gap: 0.5rem;">
+                            <i class="fas fa-check-circle" style="color: var(--success);"></i>
+                            <span>CCTV Coordination</span>
+                        </div>
+                    </div>
+                    
+                    <div class="service-actions" style="display: flex; gap: 1rem; flex-wrap: wrap;">
+                        <a href="contact.html" class="btn btn-primary">
+                            <i class="fas fa-file-alt"></i> Get Quote
+                        </a>
+                        <a href="tel:+918899254163" class="btn btn-secondary" style="background: var(--primary-dark); color: white; border-color: var(--primary-dark);">
+                            <i class="fas fa-phone-alt"></i> Call Now
+                        </a>
+                        <a href="https://wa.me/918899254163?text=Hi, I need security services for my house/society." target="_blank" class="btn" style="background: #25d366; color: white; border-color: #25d366;">
+                            <i class="fab fa-whatsapp"></i> WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ==================== CCTV SERVICES PROMO ==================== -->
+    <section class="cctv-promo">
+        <div class="container">
+            <div class="promo-content">
+                <div class="promo-icon">
+                    <i class="fas fa-video"></i>
+                </div>
+                <div class="promo-text">
+                    <h2>Looking for CCTV & Surveillance Solutions?</h2>
+                    <p>
+                        Complete your security setup with our professional CCTV installation, repair & 
+                        maintenance services. HD cameras, remote monitoring, and annual maintenance contracts available.
+                    </p>
+                    <ul class="promo-features">
+                        <li><i class="fas fa-check"></i> Installation</li>
+                        <li><i class="fas fa-check"></i> Repair</li>
+                        <li><i class="fas fa-check"></i> AMC</li>
+                        <li><i class="fas fa-check"></i> Free Survey</li>
+                    </ul>
+                </div>
+                <div class="promo-cta">
+                    <a href="cctv.html" class="btn btn-primary">
+                        <i class="fas fa-camera"></i> Explore CCTV Solutions
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ==================== SERVICE PROCESS ==================== -->
+    <section style="padding: 5rem 0; background: var(--white);">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-tag">
+                    <span>How It Works</span>
+                </div>
+                <h2 class="section-title">Our <span>Service Process</span></h2>
+                <p class="section-subtitle">
+                    Getting started with our security services is easy and hassle-free
+                </p>
+            </div>
+            
+            <div class="process-grid" style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem; margin-top: 3rem;">
+                <div class="process-step">
+                    <div class="step-number">1</div>
+                    <div class="step-icon">
+                        <i class="fas fa-phone-alt"></i>
+                    </div>
+                    <h4 style="color: var(--primary-dark); margin-bottom: 0.5rem;">Contact Us</h4>
+                    <p style="font-size: 0.9rem; color: var(--text-light);">Call, WhatsApp, or fill our contact form with your requirements</p>
+                    <div class="step-line"></div>
+                </div>
+                
+                <div class="process-step">
+                    <div class="step-number">2</div>
+                    <div class="step-icon">
+                        <i class="fas fa-clipboard-check"></i>
+                    </div>
+                    <h4 style="color: var(--primary-dark); margin-bottom: 0.5rem;">Site Assessment</h4>
+                    <p style="font-size: 0.9rem; color: var(--text-light);">Our team visits your location to understand security needs</p>
+                    <div class="step-line"></div>
+                </div>
+                
+                <div class="process-step">
+                    <div class="step-number">3</div>
+                    <div class="step-icon">
+                        <i class="fas fa-file-invoice"></i>
+                    </div>
+                    <h4 style="color: var(--primary-dark); margin-bottom: 0.5rem;">Custom Proposal</h4>
+                    <p style="font-size: 0.9rem; color: var(--text-light);">Receive a detailed quotation tailored to your requirements</p>
+                    <div class="step-line"></div>
+                </div>
+                
+                <div class="process-step">
+                    <div class="step-number">4</div>
+                    <div class="step-icon">
+                        <i class="fas fa-user-shield"></i>
+                    </div>
+                    <h4 style="color: var(--primary-dark); margin-bottom: 0.5rem;">Deployment</h4>
+                    <p style="font-size: 0.9rem; color: var(--text-light);">Trained security personnel deployed at your premises</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ==================== FAQ SECTION ==================== -->
+    <section style="padding: 5rem 0; background: var(--light-gray);">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-tag">
+                    <span>FAQs</span>
+                </div>
+                <h2 class="section-title">Frequently Asked <span>Questions</span></h2>
+                <p class="section-subtitle">
+                    Common questions about our security services
+                </p>
+            </div>
+            
+            <div class="faq-grid" style="max-width: 900px; margin: 3rem auto 0;">
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span>How quickly can you deploy security guards?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>
+                            We can deploy trained security guards within 24-48 hours for standard requirements. 
+                            For urgent needs, we offer same-day deployment depending on availability. Contact us 
+                            to discuss your timeline.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span>Are your security guards trained and verified?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>
+                            Yes, all our security personnel undergo thorough background verification including 
+                            police clearance. They receive professional training in security protocols, emergency 
+                            response, first aid, communication skills, and customer service before deployment.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span>What is the minimum contract period?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>
+                            We offer flexible contract options. For regular security services, we typically have 
+                            monthly or annual contracts. For events, we provide single-day or multi-day bookings. 
+                            Contact us to discuss the best option for your needs.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span>Do you provide uniforms and equipment to guards?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>
+                            Yes, all our security guards are provided with proper uniforms, ID badges, and 
+                            necessary equipment such as flashlights, communication devices, and safety gear. 
+                            They always report for duty in complete professional attire.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span>What if we're not satisfied with a particular guard?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>
+                            Client satisfaction is our priority. If you're not satisfied with any security 
+                            personnel, simply inform us and we'll replace them immediately at no extra cost. 
+                            We ensure only the best-suited personnel work at your premises.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span>Do you offer services outside Jammu city?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>
+                            Yes, we provide security services across Jammu & Kashmir region. This includes 
+                            Jammu city and surrounding areas. Contact us with your location details and we'll 
+                            confirm service availability.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ==================== CTA SECTION ==================== -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Secure Your Property?</h2>
+                <p>Contact us today for a free consultation and customized security solution</p>
+                <div class="cta-buttons">
+                    <a href="contact.html" class="btn btn-primary">
+                        <i class="fas fa-file-alt"></i> Request Quote
+                    </a>
+                    <a href="tel:+918899254163" class="btn btn-outline-light">
+                        <i class="fas fa-phone-alt"></i> +91 88992 54163
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="container">
+                <div class="footer-grid">
+                    <!-- Footer About -->
+                    <div class="footer-col">
+                        <div class="footer-logo">
+                            <img src="images/logo.png" alt="Suraksha Security Logo" class="footer-logo-img">
+                            <div class="logo-text">
+                                <span class="logo-main">Suraksha</span>
+                                <span class="logo-sub">Security Services</span>
+                            </div>
+                        </div>
+                        <p class="footer-about">
+                            Professional security guards, surveillance & CCTV installation services 
+                            in Jammu & Kashmir. Your trusted partner for complete security solutions.
+                        </p>
+                        <div class="footer-social">
+                            <a href="https://www.instagram.com/surakshss2024?igsh=cTE2YmU5dm90cDJu&utm_source=qr" target="_blank" aria-label="Instagram">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="https://wa.me/918899254163" target="_blank" aria-label="WhatsApp">
+                                <i class="fab fa-whatsapp"></i>
+                            </a>
+                            <a href="mailto:surakshass2024@gmail.com" aria-label="Email">
+                                <i class="fas fa-envelope"></i>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <!-- Quick Links -->
+                    <div class="footer-col">
+                        <h3>Quick Links</h3>
+                        <ul class="footer-links">
+                            <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+                            <li><a href="about.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+                            <li><a href="services.html"><i class="fas fa-chevron-right"></i> Services</a></li>
+                            <li><a href="cctv.html"><i class="fas fa-chevron-right"></i> CCTV Solutions</a></li>
+                            <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact Us</a></li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Services -->
+                    <div class="footer-col">
+                        <h3>Our Services</h3>
+                        <ul class="footer-links">
+                            <li><a href="services.html#security-guards"><i class="fas fa-chevron-right"></i> Security Guards</a></li>
+                            <li><a href="services.html#bouncers"><i class="fas fa-chevron-right"></i> Bouncers</a></li>
+                            <li><a href="services.html#corporate"><i class="fas fa-chevron-right"></i> Corporate Security</a></li>
+                            <li><a href="cctv.html"><i class="fas fa-chevron-right"></i> CCTV Installation</a></li>
+                            <li><a href="cctv.html#amc"><i class="fas fa-chevron-right"></i> AMC Services</a></li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Contact Info -->
+                    <div class="footer-col">
+                        <h3>Contact Us</h3>
+                        <ul class="footer-contact">
+                            <li>
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>Near Hotel Sai Sehyog, Opposite Fire Station, Gangyal, Jammu, J&K 180010</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-phone-alt"></i>
+                                <span>
+                                    <a href="tel:+918899254163">+91 88992 54163</a><br>
+                                    <a href="tel:+917006341842">+91 70063 41842</a>
+                                </span>
+                            </li>
+                            <li>
+                                <i class="fas fa-envelope"></i>
+                                <span>
+                                    <a href="mailto:surakshass2024@gmail.com">surakshass2024@gmail.com</a><br>
+                                    <a href="mailto:sumeetkumar@surakshasecurity.in">sumeetkumar@surakshasecurity.in</a>
+                                </span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="footer-bottom-content">
+                    <p>&copy; <span class="current-year">2026</span> Suraksha Security Services. All Rights Reserved.</p>
+                    <p>Designed with <i class="fas fa-heart"></i> for Your Security</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- ==================== WHATSAPP FLOATING BUTTON ==================== -->
+    <a href="https://wa.me/918899254163?text=Hello! I'm interested in your security services. Please share more details." 
+       class="whatsapp-float" 
+       target="_blank" 
+       aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+        <span class="whatsapp-tooltip">Chat with us!</span>
+    </a>
+    
+    <!-- ==================== BACK TO TOP BUTTON ==================== -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to Top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+    
+    <!-- ==================== FAQ TOGGLE SCRIPT ==================== -->
+    <script>
+        function toggleFaq(element) {
+            const faqItem = element.parentElement;
+            const answer = faqItem.querySelector('.faq-answer');
+            const icon = element.querySelector('i');
+            const isOpen = answer.style.maxHeight && answer.style.maxHeight !== '0px';
+            
+            // Close all FAQs
+            document.querySelectorAll('.faq-answer').forEach(a => {
+                a.style.maxHeight = '0px';
+            });
+            document.querySelectorAll('.faq-question i').forEach(i => {
+                i.style.transform = 'rotate(0deg)';
+            });
+            
+            // Toggle current
+            if (!isOpen) {
+                answer.style.maxHeight = answer.scrollHeight + 'px';
+                icon.style.transform = 'rotate(180deg)';
+            }
+        }
+    </script>
+    
+    <!-- ==================== MAIN JAVASCRIPT ==================== -->
+    <script src="js/main.js"></script>
+</body>
+</html>

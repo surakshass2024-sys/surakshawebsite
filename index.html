@@ -1,0 +1,978 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- ============================================
+         Suraksha Security Services
+         Home Page - index.html
+         ============================================ -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    
+    <!-- SEO Meta Tags -->
+    <title>Suraksha Security Services | Best Security Guards & CCTV Installation in Jammu</title>
+    <meta name="description" content="Suraksha Security Services provides professional security guards, bouncers, event security, CCTV installation & surveillance solutions in Jammu. 24x7 protection for residential, commercial & industrial properties.">
+    <meta name="keywords" content="security services jammu, security guards, CCTV installation, surveillance, bouncers, event security, corporate security, night guards, house security, society security, Jammu Kashmir, suraksha security">
+    <meta name="author" content="Suraksha Security Services">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph / Social Media -->
+    <meta property="og:title" content="Suraksha Security Services | Professional Security Solutions">
+    <meta property="og:description" content="24x7 professional security guards, CCTV installation & surveillance services in Jammu.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.surakshasecurity.in">
+    <meta property="og:image" content="images/logo.png">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://www.surakshasecurity.in/">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="images/logo.png">
+    <link rel="apple-touch-icon" href="images/logo.png">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- Logo Styling -->
+    <style>
+        /* Logo Image Styling */
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+        }
+
+        .logo-image {
+            width: 50px;
+            height: 50px;
+            object-fit: contain;
+            transition: transform 0.3s ease;
+        }
+
+        .logo:hover .logo-image {
+            transform: scale(1.1);
+        }
+
+        .logo-text {
+            display: flex;
+            flex-direction: column;
+            gap: 0;
+        }
+
+        .logo-main {
+            font-size: 24px;
+            font-weight: 700;
+            color: #1a1a1a;
+            font-family: 'Rajdhani', sans-serif;
+            line-height: 1;
+        }
+
+        .logo-sub {
+            font-size: 11px;
+            font-weight: 500;
+            color: #666;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        /* For sticky header */
+        .header.sticky .logo-main {
+            color: #fff;
+        }
+
+        .header.sticky .logo-sub {
+            color: rgba(255,255,255,0.8);
+        }
+
+        /* Footer Logo Styling */
+        .footer-logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 20px;
+        }
+
+        .footer-logo-img {
+            width: 50px;
+            height: 50px;
+            object-fit: contain;
+        }
+
+        .footer-logo .logo-main {
+            color: #fff;
+        }
+
+        .footer-logo .logo-sub {
+            color: rgba(255,255,255,0.7);
+        }
+
+        /* Mobile Responsive */
+        @media (max-width: 768px) {
+            .logo-image {
+                width: 40px;
+                height: 40px;
+            }
+            
+            .logo-main {
+                font-size: 20px;
+            }
+            
+            .logo-sub {
+                font-size: 9px;
+            }
+        }
+    </style>
+</head>
+<body>
+    
+    <!-- ==================== TOP BAR ==================== -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="top-bar-content">
+                <div class="top-bar-left">
+                    <span><i class="fas fa-clock"></i> 24x7 Security Services Available</span>
+                    <span><i class="fas fa-map-marker-alt"></i> Gangyal, Jammu, J&K</span>
+                </div>
+                <div class="top-bar-right">
+                    <a href="tel:+918899254163"><i class="fas fa-phone-alt"></i> +91 88992 54163</a>
+                    <a href="mailto:surakshass2024@gmail.com"><i class="fas fa-envelope"></i> surakshass2024@gmail.com</a>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/surakshss2024?igsh=cTE2YmU5dm90cDJu&utm_source=qr" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://wa.me/918899254163" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- ==================== HEADER / NAVIGATION ==================== -->
+    <header class="header" id="header">
+        <div class="container">
+            <nav class="navbar">
+                <!-- ✅ Logo with Image -->
+                <a href="index.html" class="logo">
+                    <img src="images/logo.png" alt="Suraksha Security Services Logo" class="logo-image">
+                    <div class="logo-text">
+                        <span class="logo-main">Suraksha</span>
+                        <span class="logo-sub">Security Services</span>
+                    </div>
+                </a>
+                
+                <!-- Navigation Menu -->
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html" class="nav-link active">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About Us</a></li>
+                    <li><a href="services.html" class="nav-link">Services</a></li>
+                    <li><a href="cctv.html" class="nav-link">CCTV Solutions</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+                
+                <!-- CTA Button -->
+                <a href="contact.html" class="nav-cta">
+                    <i class="fas fa-phone-alt"></i> Get a Quote
+                </a>
+                
+                <!-- Mobile Menu Toggle -->
+                <div class="hamburger" id="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+    
+    <!-- ==================== HERO SECTION ==================== -->
+    <section class="hero" id="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-particles" id="particles"></div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <i class="fas fa-shield-alt"></i> Trusted Security Partner 
+                </div>
+                <h1 class="hero-title">
+                    Your Safety,<br>
+                    <span class="highlight">Our Responsibility</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Professional 24x7 Security Guards, Surveillance & CCTV Installation Services 
+                    for Residential, Commercial & Industrial Properties in Jammu & Kashmir
+                </p>
+                <div class="hero-buttons">
+                    <a href="contact.html" class="btn btn-primary">
+                        <i class="fas fa-file-alt"></i> Get a Quote
+                    </a>
+                    <a href="tel:+918899254163" class="btn btn-secondary">
+                        <i class="fas fa-phone-alt"></i> Call Now
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <div class="stat-icon"><i class="fas fa-users"></i></div>
+                        <div class="stat-info">
+                            <span class="stat-number" data-count="500">0</span>+
+                            <span class="stat-label">Trained Guards</span>
+                        </div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-icon"><i class="fas fa-building"></i></div>
+                        <div class="stat-info">
+                            <span class="stat-number" data-count="200">0</span>+
+                            <span class="stat-label">Clients Served</span>
+                        </div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-icon"><i class="fas fa-clock"></i></div>
+                        <div class="stat-info">
+                            <span class="stat-number">24/7</span>
+                            <span class="stat-label">Support Available</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <a href="#about-intro"><i class="fas fa-chevron-down"></i></a>
+        </div>
+    </section>
+    
+    <!-- ==================== TRUST BADGES ==================== -->
+    <section class="trust-badges">
+        <div class="container">
+            <div class="badges-grid">
+                <div class="badge-item">
+                    <div class="badge-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h3>8+ Years</h3>
+                    <p>Industry Experience</p>
+                </div>
+                <div class="badge-item">
+                    <div class="badge-icon">
+                        <i class="fas fa-user-shield"></i>
+                    </div>
+                    <h3>Trained Guards</h3>
+                    <p>Professional Staff</p>
+                </div>
+                <div class="badge-item">
+                    <div class="badge-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3>24/7 Support</h3>
+                    <p>Always Available</p>
+                </div>
+                <div class="badge-item">
+                    <div class="badge-icon">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <h3>Licensed</h3>
+                    <p>Govt. Approved</p>
+                </div>
+                <div class="badge-item">
+                    <div class="badge-icon">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <h3>CCTV Experts</h3>
+                    <p>Complete Solutions</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ==================== ABOUT INTRO SECTION ==================== -->
+    <section class="about-intro" id="about-intro">
+        <div class="container">
+            <div class="about-intro-grid">
+                <div class="about-intro-image">
+                    <div class="image-wrapper">
+                        <!-- ✅ Replace with actual company image -->
+                        <img src="images/logo.png" alt="Suraksha Security Services" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="experience-badge">
+                        <span class="years">8+</span>
+                        <span class="text">Years of<br>Excellence</span>
+                    </div>
+                </div>
+                <div class="about-intro-content">
+                    <div class="section-tag">
+                        <span>About Us</span>
+                    </div>
+                    <h2 class="section-title">Welcome to <span>Suraksha</span> Security Services</h2>
+                    <p class="intro-text">
+                        Suraksha Security Services is a premier security solutions provider based in Jammu, 
+                        offering comprehensive security and surveillance services to residential, commercial, and 
+                        industrial clients across Jammu & Kashmir.
+                    </p>
+                    <p>
+                        With a team of highly trained security professionals and cutting-edge CCTV technology, 
+                        we ensure complete protection and peace of mind for our valued clients. Our commitment 
+                        to discipline, professionalism, and round-the-clock vigilance sets us apart in the industry.
+                    </p>
+                    <ul class="about-features">
+                        <li><i class="fas fa-check-circle"></i> Government Licensed & Approved</li>
+                        <li><i class="fas fa-check-circle"></i> Trained & Verified Security Personnel</li>
+                        <li><i class="fas fa-check-circle"></i> Modern Surveillance Technology</li>
+                        <li><i class="fas fa-check-circle"></i> Quick Response & 24/7 Monitoring</li>
+                    </ul>
+                    <a href="about.html" class="btn btn-primary">
+                        Learn More About Us <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ==================== SERVICES SECTION ==================== -->
+    <section class="services-section" id="services">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-tag">
+                    <span>Our Services</span>
+                </div>
+                <h2 class="section-title">Comprehensive <span>Security Solutions</span></h2>
+                <p class="section-subtitle">
+                    We offer a wide range of professional security services tailored to meet 
+                    the unique needs of homes, businesses, and events.
+                </p>
+            </div>
+            
+            <div class="services-grid">
+                <!-- Service Card 1 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-user-shield"></i>
+                    </div>
+                    <h3>Security Guards</h3>
+                    <p>Professional security guards for residential, commercial & industrial premises with 24/7 vigilance.</p>
+                    <a href="services.html#security-guards" class="service-link">
+                        Learn More <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+                
+                <!-- Service Card 2 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-dumbbell"></i>
+                    </div>
+                    <h3>Bouncers & Event Security</h3>
+                    <p>Trained bouncers and event security personnel for parties, weddings, corporate events & more.</p>
+                    <a href="services.html#bouncers" class="service-link">
+                        Learn More <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+                
+                <!-- Service Card 3 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <h3>Corporate Security</h3>
+                    <p>Comprehensive security solutions for offices, IT parks, banks & corporate establishments.</p>
+                    <a href="services.html#corporate" class="service-link">
+                        Learn More <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+                
+                <!-- Service Card 4 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-moon"></i>
+                    </div>
+                    <h3>Night Guard Services</h3>
+                    <p>Dedicated night patrol and guard services to ensure safety during night hours.</p>
+                    <a href="services.html#night-guards" class="service-link">
+                        Learn More <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+                
+                <!-- Service Card 5 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <h3>House & Society Security</h3>
+                    <p>Reliable security for residential societies, apartments & individual houses.</p>
+                    <a href="services.html#house-security" class="service-link">
+                        Learn More <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+                
+                <!-- Service Card 6 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <h3>CCTV Installation</h3>
+                    <p>Complete CCTV surveillance solutions including installation, repair & annual maintenance.</p>
+                    <a href="cctv.html" class="service-link">
+                        Learn More <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="services-cta">
+                <a href="services.html" class="btn btn-primary">
+                    View All Services <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ==================== CCTV PROMO BANNER ==================== -->
+    <section class="cctv-promo">
+        <div class="cctv-promo-overlay"></div>
+        <div class="container">
+            <div class="promo-content">
+                <div class="promo-icon">
+                    <i class="fas fa-video"></i>
+                </div>
+                <div class="promo-text">
+                    <h2>Complete CCTV Surveillance Solutions</h2>
+                    <p>
+                        Protect your property with our advanced CCTV installation, repair & maintenance services. 
+                        IP cameras, wireless cameras, DVR/NVR setup & Annual Maintenance Contracts available.
+                    </p>
+                    <ul class="promo-features">
+                        <li><i class="fas fa-check"></i> HD & 4K Cameras</li>
+                        <li><i class="fas fa-check"></i> Night Vision</li>
+                        <li><i class="fas fa-check"></i> Remote Monitoring</li>
+                        <li><i class="fas fa-check"></i> Free Site Survey</li>
+                    </ul>
+                </div>
+                <div class="promo-cta">
+                    <a href="cctv.html" class="btn btn-primary">
+                        <i class="fas fa-camera"></i> Explore CCTV Solutions
+                    </a>
+                    <a href="tel:+918899254163" class="btn btn-outline">
+                        <i class="fas fa-phone-alt"></i> Call for Free Quote
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ==================== WHY CHOOSE US ==================== -->
+    <section class="why-choose">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-tag">
+                    <span>Why Choose Us</span>
+                </div>
+                <h2 class="section-title">What Makes <span>Us Different</span></h2>
+                <p class="section-subtitle">
+                    Our commitment to excellence and client safety makes us the preferred security partner
+                </p>
+            </div>
+            
+            <div class="why-choose-grid">
+                <div class="why-item">
+                    <div class="why-icon">
+                        <i class="fas fa-user-check"></i>
+                    </div>
+                    <h3>Verified Personnel</h3>
+                    <p>All our security staff undergo thorough background verification and police clearance.</p>
+                </div>
+                
+                <div class="why-item">
+                    <div class="why-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>Professional Training</h3>
+                    <p>Regular training programs ensure our guards are equipped with latest security skills.</p>
+                </div>
+                
+                <div class="why-item">
+                    <div class="why-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>Quick Deployment</h3>
+                    <p>Fast and efficient deployment of security personnel as per your requirements.</p>
+                </div>
+                
+                <div class="why-item">
+                    <div class="why-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3>24/7 Control Room</h3>
+                    <p>Round-the-clock monitoring and instant response to any security concerns.</p>
+                </div>
+                
+                <div class="why-item">
+                    <div class="why-icon">
+                        <i class="fas fa-hand-holding-usd"></i>
+                    </div>
+                    <h3>Competitive Pricing</h3>
+                    <p>Best-in-class security services at affordable and transparent pricing.</p>
+                </div>
+                
+                <div class="why-item">
+                    <div class="why-icon">
+                        <i class="fas fa-clipboard-check"></i>
+                    </div>
+                    <h3>Compliance Focus</h3>
+                    <p>Strict adherence to all statutory requirements and industry standards.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+   
+    <!-- ==================== TESTIMONIALS SECTION ==================== -->
+<section class="testimonials">
+    <div class="container">
+        <div class="section-header">
+            <div class="section-tag">
+                <span>Testimonials</span>
+            </div>
+            <h2 class="section-title">What Our <span>Clients Say</span></h2>
+            <p class="section-subtitle">
+                Trusted by businesses and homeowners across Jammu & Kashmir
+            </p>
+        </div>
+        
+        <div class="testimonials-slider" id="testimonialSlider">
+            <div class="testimonial-track">
+                <!-- Testimonial 1 - Residential Society -->
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">
+                        "Suraksha Security ki services bahut hi professional hain. Hamare society mein 1 saal se guards deployed hain. 
+                        Punctuality aur discipline mein excellent hain. Jammu mein best security service provider!"
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>Sr. Jaskaran Singh</h4>
+                            <span>Society President,  Enclave, Jammu</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 2 - Commercial Business -->
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">
+                        "Hamari showroom ke liye CCTV installation karwayi thi. Bahut accha kaam kiya team ne. 
+                        Remote monitoring bhi setup kar di. Rates bhi reasonable the. Highly recommended!"
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>Mr. Sahib Irfan</h4>
+                            <span>Show Room Owner,  Channi </span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 3 - Wedding Event -->
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">
+                        "Apni beti ki shaadi mein bouncers hire kiye the. Bahut professional team thi. 
+                        Crowd management ekdam perfect tha. Security ko lekar koi tension nahi rahi."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>Mr. Gupta</h4>
+                            <span>Medical Professional, Gandhi Nagar, Jammu</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 4 - Factory/Industrial -->
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">
+                        "Suraksha Security hamare factory ke liye 3 saal se guards provide kar rahi hai. 
+                        Day aur night shift dono mein reliable service. Background verification bhi proper hai."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>Mr. Singh </h4>
+                            <span>Factory Manager, Bari Brahmana Industrial Estate</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 5 - Hotel -->
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <p class="testimonial-text">
+                        "Hamare hotel mein CCTV cameras aur security guards dono ki service li hai. 
+                        24x7 monitoring bahut acchi hai. Guests ko bhi safe feel hota hai."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>Mr. Mahajan</h4>
+                            <span>Hotel Manager, Hotel Industry, Jammu</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 6 - Retail Shop -->
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">
+                        "Meri jewellery shop ke liye best security solution mila. Night guard bahut vigilant hai. 
+                        CCTV system bhi latest technology ka laga diya. Very satisfied!"
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>Arun Khanna</h4>
+                            <span>Owner, Khanna Jewellers, Hari Market</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 7 - Housing Society -->
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">
+                        "Green Valley Society mein security guards deployed hain pichhle 18 months se. 
+                        Bahut responsible aur well-trained staff hai. Night patrolling bhi regular hoti hai."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>Mrs. Neena</h4>
+                            <span>Resident,Talab Tillo</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 8 - Corporate Office -->
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">
+                        "Our IT office has been using their corporate security services for over a year. 
+                        Professional guards, proper access control, and excellent coordination with management."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>Mr. Sumeet Kumar</h4>
+                            <span>HR Manager, ASA Traders, Jammu</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 9 - Restaurant -->
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">
+                        "Hamare restaurant mein weekends pe bouncer service lete hain. Crowd control bahut accha hai. 
+                        Professional approach aur decent rates. Best security service in Jammu!"
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>Mr. Akhil</h4>
+                            <span>Owner,  Restaurant, Jammu</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 10 - Educational Institute -->
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <p class="testimonial-text">
+                        "School premises ke liye security guards aur CCTV dono liye hain. 
+                        Parents ko confidence milta hai. Guards bahut cooperative hain students ke saath."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>Mrs.Sharma</h4>
+                            <span>school Principal,  Jammu</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 11 - Private Residence -->
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">
+                        "Apne bungalow ke liye night guard rakha hai. Bahut sincere aur alert hai. 
+                        Family ko complete peace of mind mili hai. Thank you Suraksha Security!"
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>Col. (Retd.)  Dogra</h4>
+                            <span>Homeowner, Bantalab, Jammu</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 12 - Bank -->
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">
+                        "Our bank branch security is handled by Suraksha for past 2 years. 
+                        Well-trained guards, proper uniform, and excellent discipline. Very professional service."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>Mr. Kumar</h4>
+                            <span>Branch Manager, Punjab National Bank, Jammu</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+            
+            <!-- Slider Controls -->
+            <div class="slider-controls">
+                <button class="slider-btn prev" id="prevBtn">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <div class="slider-dots" id="sliderDots"></div>
+                <button class="slider-btn next" id="nextBtn">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+</section>
+    <!-- ==================== CTA SECTION ==================== -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Secure Your Property?</h2>
+                <p>Contact us today for a free consultation and customized security solution</p>
+                <div class="cta-buttons">
+                    <a href="contact.html" class="btn btn-primary">
+                        <i class="fas fa-file-alt"></i> Request Quote
+                    </a>
+                    <a href="tel:+918899254163" class="btn btn-outline-light">
+                        <i class="fas fa-phone-alt"></i> +91 88992 54163
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="container">
+                <div class="footer-grid">
+                    <!-- Footer About -->
+                    <div class="footer-col">
+                        <!-- ✅ Footer Logo with Image -->
+                        <div class="footer-logo">
+                            <img src="images/logo.png" alt="Suraksha Logo" class="footer-logo-img">
+                            <div class="logo-text">
+                                <span class="logo-main">Suraksha</span>
+                                <span class="logo-sub">Security Services</span>
+                            </div>
+                        </div>
+                        <p class="footer-about">
+                            Professional security guards, surveillance & CCTV installation services 
+                            in Jammu & Kashmir. Your trusted partner for complete security solutions.
+                        </p>
+                        <div class="footer-social">
+                            <a href="https://www.instagram.com/surakshss2024?igsh=cTE2YmU5dm90cDJu&utm_source=qr" target="_blank" aria-label="Instagram">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="https://wa.me/918899254163" target="_blank" aria-label="WhatsApp">
+                                <i class="fab fa-whatsapp"></i>
+                            </a>
+                            <a href="mailto:surakshass2024@gmail.com" aria-label="Email">
+                                <i class="fas fa-envelope"></i>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <!-- Quick Links -->
+                    <div class="footer-col">
+                        <h3>Quick Links</h3>
+                        <ul class="footer-links">
+                            <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+                            <li><a href="about.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+                            <li><a href="services.html"><i class="fas fa-chevron-right"></i> Services</a></li>
+                            <li><a href="cctv.html"><i class="fas fa-chevron-right"></i> CCTV Solutions</a></li>
+                            <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact Us</a></li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Services -->
+                    <div class="footer-col">
+                        <h3>Our Services</h3>
+                        <ul class="footer-links">
+                            <li><a href="services.html#security-guards"><i class="fas fa-chevron-right"></i> Security Guards</a></li>
+                            <li><a href="services.html#bouncers"><i class="fas fa-chevron-right"></i> Bouncers</a></li>
+                            <li><a href="services.html#corporate"><i class="fas fa-chevron-right"></i> Corporate Security</a></li>
+                            <li><a href="cctv.html"><i class="fas fa-chevron-right"></i> CCTV Installation</a></li>
+                            <li><a href="cctv.html#amc"><i class="fas fa-chevron-right"></i> AMC Services</a></li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Contact Info -->
+                    <div class="footer-col">
+                        <h3>Contact Us</h3>
+                        <ul class="footer-contact">
+                            <li>
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>Near Hotel Sai Sehyog, Opposite Fire Station, Gangyal, Jammu, J&K 180010</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-phone-alt"></i>
+                                <span>
+                                    <a href="tel:+918899254163">+91 88992 54163</a><br>
+                                    <a href="tel:+917006341842">+91 70063 41842</a>
+                                </span>
+                            </li>
+                            <li>
+                                <i class="fas fa-envelope"></i>
+                                <span>
+                                    <a href="mailto:surakshass2024@gmail.com">surakshass2024@gmail.com</a><br>
+                                    <a href="mailto:sumeetkumar@surakshasecurity.in">sumeetkumar@surakshasecurity.in</a>
+                                </span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="footer-bottom-content">
+                    <p>&copy; <span class="current-year">2026</span> Suraksha Security Services. All Rights Reserved.</p>
+                    <p>Designed with <i class="fas fa-heart"></i> for Your Security</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- ==================== WHATSAPP FLOATING BUTTON ==================== -->
+    <a href="https://wa.me/918899254163?text=Hello! I'm interested in your security services. Please share more details." 
+       class="whatsapp-float" 
+       target="_blank" 
+       aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+        <span class="whatsapp-tooltip">Chat with us!</span>
+    </a>
+    
+    <!-- ==================== BACK TO TOP BUTTON ==================== -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to Top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+    
+    <!-- ==================== JAVASCRIPT ==================== -->
+    <script src="js/main.js"></script>
+</body>
+</html>

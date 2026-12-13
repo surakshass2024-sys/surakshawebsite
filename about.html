@@ -1,0 +1,952 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- ============================================
+         Suraksha Security Services
+         About Us Page - about.html
+         ============================================ -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    
+    <!-- SEO Meta Tags -->
+    <title>About Us | Suraksha Security Services - Trusted Security Provider in Jammu</title>
+    <meta name="description" content="Learn about Suraksha Security Services - Jammu's trusted security provider with 8+ years of Industry experience, trained guards, and professional CCTV solutions. Our mission is your safety.">
+    <meta name="keywords" content="about suraksha security, security company jammu, professional security services, trained security guards, CCTV experts jammu, security agency J&K">
+    <meta name="author" content="Suraksha Security Services">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph / Social Media -->
+    <meta property="og:title" content="About Us | Suraksha Security Services">
+    <meta property="og:description" content="Jammu's trusted security provider with 8+ years of Industry experience and trained professionals.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.surakshasecurity.in/about.html">
+    <meta property="og:image" content="images/logo.png">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://www.surakshasecurity.in/about.html">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="images/logo.png">
+    <link rel="apple-touch-icon" href="images/logo.png">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Logo Styling -->
+    <style>
+        /* Logo Image Styling */
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+        }
+
+        .logo-image {
+            width: 50px;
+            height: 50px;
+            object-fit: contain;
+            transition: transform 0.3s ease;
+        }
+
+        .logo:hover .logo-image {
+            transform: scale(1.1);
+        }
+
+        .logo-text {
+            display: flex;
+            flex-direction: column;
+            gap: 0;
+        }
+
+        .logo-main {
+            font-size: 24px;
+            font-weight: 700;
+            color: #1a1a1a;
+            font-family: 'Rajdhani', sans-serif;
+            line-height: 1;
+        }
+
+        .logo-sub {
+            font-size: 11px;
+            font-weight: 500;
+            color: #666;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        /* For sticky header */
+        .header.sticky .logo-main {
+            color: #fff;
+        }
+
+        .header.sticky .logo-sub {
+            color: rgba(255,255,255,0.8);
+        }
+
+        /* Footer Logo Styling */
+        .footer-logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 20px;
+        }
+
+        .footer-logo-img {
+            width: 50px;
+            height: 50px;
+            object-fit: contain;
+        }
+
+        .footer-logo .logo-main {
+            color: #fff;
+        }
+
+        .footer-logo .logo-sub {
+            color: rgba(255,255,255,0.7);
+        }
+
+        /* About Company Image */
+        .about-company-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 12px;
+        }
+
+        /* Mobile Responsive */
+        @media (max-width: 768px) {
+            .logo-image {
+                width: 40px;
+                height: 40px;
+            }
+            
+            .logo-main {
+                font-size: 20px;
+            }
+            
+            .logo-sub {
+                font-size: 9px;
+            }
+        }
+
+        /* About Stats Inline */
+        .about-stats-inline {
+            display: flex;
+            gap: 2rem;
+            margin-top: 2rem;
+            padding-top: 2rem;
+            border-top: 1px solid var(--medium-gray);
+        }
+        
+        .stat-inline {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+        
+        .stat-inline i {
+            font-size: 2rem;
+            color: var(--accent-yellow);
+        }
+        
+        .stat-inline strong {
+            display: block;
+            font-family: var(--font-heading);
+            font-size: 1.5rem;
+            color: var(--primary-dark);
+            line-height: 1;
+        }
+        
+        .stat-inline span {
+            font-size: 0.875rem;
+            color: var(--text-light);
+        }
+        
+        /* Mission Vision Points */
+        .mv-points {
+            margin-top: 1.5rem;
+            text-align: left;
+        }
+        
+        .mv-points li {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.5rem 0;
+            color: var(--text-dark);
+        }
+        
+        .mv-points li i {
+            color: var(--success);
+        }
+        
+        /* Why Choose List */
+        .why-choose-list {
+            margin-top: 1.5rem;
+        }
+        
+        .why-choose-item {
+            display: flex;
+            gap: 1rem;
+            padding: 1.25rem 0;
+            border-bottom: 1px solid var(--medium-gray);
+        }
+        
+        .why-choose-item:last-child {
+            border-bottom: none;
+        }
+        
+        .why-choose-icon {
+            width: 50px;
+            height: 50px;
+            background: var(--gradient-primary);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--accent-yellow);
+            font-size: 1.25rem;
+            flex-shrink: 0;
+        }
+        
+        .why-choose-content h4 {
+            font-weight: 600;
+            color: var(--primary-dark);
+            margin-bottom: 0.5rem;
+        }
+        
+        .why-choose-content p {
+            font-size: 0.9375rem;
+            color: var(--text-light);
+            margin: 0;
+            line-height: 1.6;
+        }
+        
+        /* Certifications Hover */
+        .cert-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+        }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .about-stats-inline {
+                flex-direction: column;
+                gap: 1rem;
+            }
+            
+            .experience-grid {
+                grid-template-columns: repeat(2, 1fr) !important;
+            }
+            
+            .certifications-grid {
+                grid-template-columns: repeat(2, 1fr) !important;
+            }
+            
+            .training-list {
+                grid-template-columns: 1fr !important;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .experience-grid {
+                grid-template-columns: 1fr !important;
+            }
+            
+            .certifications-grid {
+                grid-template-columns: 1fr !important;
+            }
+            
+            .values-grid {
+                grid-template-columns: 1fr !important;
+            }
+        }
+    </style>
+</head>
+<body>
+    
+    <!-- ==================== TOP BAR ==================== -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="top-bar-content">
+                <div class="top-bar-left">
+                    <span><i class="fas fa-clock"></i> 24x7 Security Services Available</span>
+                    <span><i class="fas fa-map-marker-alt"></i> Gangyal, Jammu, J&K</span>
+                </div>
+                <div class="top-bar-right">
+                    <a href="tel:+918899254163"><i class="fas fa-phone-alt"></i> +91 88992 54163</a>
+                    <a href="mailto:surakshass2024@gmail.com"><i class="fas fa-envelope"></i> surakshass2024@gmail.com</a>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/surakshss2024?igsh=cTE2YmU5dm90cDJu&utm_source=qr" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://wa.me/918899254163" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- ==================== HEADER / NAVIGATION ==================== -->
+    <header class="header" id="header">
+        <div class="container">
+            <nav class="navbar">
+                <!-- Logo with Image -->
+                <a href="index.html" class="logo">
+                    <img src="images/logo.png" alt="Suraksha Security Services Logo" class="logo-image">
+                    <div class="logo-text">
+                        <span class="logo-main">Suraksha</span>
+                        <span class="logo-sub">Security Services</span>
+                    </div>
+                </a>
+                
+                <!-- Navigation Menu -->
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link active">About Us</a></li>
+                    <li><a href="services.html" class="nav-link">Services</a></li>
+                    <li><a href="cctv.html" class="nav-link">CCTV Solutions</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+                
+                <!-- CTA Button -->
+                <a href="contact.html" class="nav-cta">
+                    <i class="fas fa-phone-alt"></i> Get a Quote
+                </a>
+                
+                <!-- Mobile Menu Toggle -->
+                <div class="hamburger" id="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+    
+    <!-- ==================== PAGE HEADER ==================== -->
+    <section class="page-header">
+        <div class="page-header-content">
+            <div class="container">
+                <h1>About <span>Us</span></h1>
+                <nav class="breadcrumb">
+                    <a href="index.html">Home</a>
+                    <i class="fas fa-chevron-right"></i>
+                    <span>About Us</span>
+                </nav>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ==================== ABOUT INTRO SECTION ==================== -->
+    <section class="about-section">
+        <div class="container">
+            <div class="about-grid">
+                <!-- About Image -->
+                <div class="about-intro-image">
+                    <div class="image-wrapper">
+                        <!-- Company Image - Replace with actual company/office image -->
+                        <img src="images/logo.png" alt="Suraksha Security Services Company" class="about-company-img">
+                    </div>
+                    <div class="experience-badge">
+                        <span class="years">8+</span>
+                        <span class="text">Years of<br> Excellence</span>
+                    </div>
+                </div>
+                
+                <!-- About Content -->
+                <div class="about-intro-content">
+                    <div class="section-tag">
+                        <span>Who We Are</span>
+                    </div>
+                    <h2 class="section-title">Welcome to <span>Suraksha</span> Security Services</h2>
+                    <p class="intro-text">
+                        <strong>Suraksha Security Services</strong> is a premier security solutions provider 
+                        headquartered in Jammu, Jammu & Kashmir. Founded with a vision to provide uncompromising 
+                        security services, we have grown to become one of the most trusted names in the region's 
+                        security industry.
+                    </p>
+                    <p>
+                        Our journey began with a simple belief: every individual, business, and property deserves 
+                        professional protection. Today, we serve hundreds of clients across residential, commercial, 
+                        and industrial sectors, providing them with peace of mind through our dedicated security 
+                        personnel and cutting-edge surveillance solutions.
+                    </p>
+                    <p>
+                        What sets us apart is our unwavering commitment to excellence, discipline, and client 
+                        satisfaction. Our team comprises rigorously trained security professionals who understand 
+                        the importance of vigilance, quick response, and maintaining the highest standards of 
+                        professionalism at all times.
+                    </p>
+                    <div class="about-stats-inline">
+                        <div class="stat-inline">
+                            <i class="fas fa-users"></i>
+                            <div>
+                                <strong>500+</strong>
+                                <span>Trained Guards</span>
+                            </div>
+                        </div>
+                        <div class="stat-inline">
+                            <i class="fas fa-building"></i>
+                            <div>
+                                <strong>200+</strong>
+                                <span>Clients Served</span>
+                            </div>
+                        </div>
+                        <div class="stat-inline">
+                            <i class="fas fa-award"></i>
+                            <div>
+                                <strong>100%</strong>
+                                <span>Commitment</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ==================== MISSION & VISION SECTION ==================== -->
+    <section class="mission-vision">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-tag">
+                    <span>Our Purpose</span>
+                </div>
+                <h2 class="section-title">Mission & <span>Vision</span></h2>
+                <p class="section-subtitle">
+                    Guided by our core values, we strive to set new standards in the security industry
+                </p>
+            </div>
+            
+            <div class="mv-grid">
+                <!-- Mission Card -->
+                <div class="mv-card">
+                    <div class="mv-icon">
+                        <i class="fas fa-bullseye"></i>
+                    </div>
+                    <h3>Our Mission</h3>
+                    <p>
+                        To provide comprehensive, reliable, and professional security services that protect 
+                        our clients' lives, assets, and properties. We are committed to delivering exceptional 
+                        security solutions through well-trained personnel, advanced technology, and a 
+                        customer-centric approach. Our mission is to create safe environments where businesses 
+                        can thrive and individuals can live without fear.
+                    </p>
+                    <ul class="mv-points">
+                        <li><i class="fas fa-check"></i> Protect lives and properties</li>
+                        <li><i class="fas fa-check"></i> Deliver exceptional service quality</li>
+                        <li><i class="fas fa-check"></i> Build lasting client relationships</li>
+                        <li><i class="fas fa-check"></i> Maintain highest ethical standards</li>
+                    </ul>
+                </div>
+                
+                <!-- Vision Card -->
+                <div class="mv-card">
+                    <div class="mv-icon">
+                        <i class="fas fa-eye"></i>
+                    </div>
+                    <h3>Our Vision</h3>
+                    <p>
+                        To be the most trusted and preferred security service provider in Jammu & Kashmir, 
+                        recognized for our professionalism, reliability, and innovative approach to safety. 
+                        We envision a future where every home, business, and institution has access to 
+                        world-class security services, and where our name becomes synonymous with trust 
+                        and protection.
+                    </p>
+                    <ul class="mv-points">
+                        <li><i class="fas fa-check"></i> Lead the regional security industry</li>
+                        <li><i class="fas fa-check"></i> Embrace technological innovations</li>
+                        <li><i class="fas fa-check"></i> Expand our service reach</li>
+                        <li><i class="fas fa-check"></i> Set industry benchmarks</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ==================== WHY CHOOSE US SECTION ==================== -->
+    <section class="about-section" id="why-choose">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-tag">
+                    <span>Why Choose Us</span>
+                </div>
+                <h2 class="section-title">What Makes <span>Us Different</span></h2>
+                <p class="section-subtitle">
+                    Discover the advantages of partnering with Suraksha Security Services
+                </p>
+            </div>
+            
+            <div class="about-grid reverse">
+                <!-- Content -->
+                <div class="about-intro-content">
+                    <h3 style="font-family: var(--font-heading); font-size: 1.75rem; color: var(--primary-dark); margin-bottom: 1.5rem;">
+                        Your Trusted Security Partner
+                    </h3>
+                    <p>
+                        Choosing the right security partner is crucial for the safety of your loved ones and assets. 
+                        At Suraksha Security Services, we understand this responsibility and go above and 
+                        beyond to exceed your expectations.
+                    </p>
+                    
+                    <div class="why-choose-list">
+                        <div class="why-choose-item">
+                            <div class="why-choose-icon">
+                                <i class="fas fa-user-shield"></i>
+                            </div>
+                            <div class="why-choose-content">
+                                <h4>Trained & Verified Personnel</h4>
+                                <p>All our security guards undergo rigorous background verification, police clearance, 
+                                and professional training before deployment. We ensure only the most reliable 
+                                individuals protect your premises.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="why-choose-item">
+                            <div class="why-choose-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="why-choose-content">
+                                <h4>24/7 Availability & Support</h4>
+                                <p>Security threats don't follow a schedule, and neither do we. Our control room 
+                                operates round the clock, ensuring immediate response to any security concerns 
+                                at any time of day or night.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="why-choose-item">
+                            <div class="why-choose-icon">
+                                <i class="fas fa-cogs"></i>
+                            </div>
+                            <div class="why-choose-content">
+                                <h4>Customized Security Solutions</h4>
+                                <p>We understand that every client has unique security requirements. Our team 
+                                works closely with you to design tailored security plans that address your 
+                                specific needs and concerns.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="why-choose-item">
+                            <div class="why-choose-icon">
+                                <i class="fas fa-hand-holding-usd"></i>
+                            </div>
+                            <div class="why-choose-content">
+                                <h4>Competitive & Transparent Pricing</h4>
+                                <p>Quality security doesn't have to break the bank. We offer competitive rates 
+                                with complete transparency – no hidden charges, no surprises. Just honest, 
+                                reliable security services.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Image -->
+                <div class="about-intro-image">
+                    <div class="image-wrapper">
+                        <!-- Security Guard Image - Replace with actual guard/team image -->
+                        <img src="images/logo.png" alt="Professional Security Guard" class="about-company-img">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ==================== EXPERIENCE & EXPERTISE ==================== -->
+    <section class="experience-section" style="background: var(--gradient-primary); padding: 5rem 0; color: white;">
+        <div class="container">
+            <div class="section-header" style="margin-bottom: 3rem;">
+                <div class="section-tag">
+                    <span>Our Experience</span>
+                </div>
+                <h2 class="section-title" style="color: white;">Years of <span>Excellence</span></h2>
+                <p class="section-subtitle" style="color: rgba(255,255,255,0.9);">
+                    Building trust through consistent, professional service delivery
+                </p>
+            </div>
+            
+            <div class="experience-grid" style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem; text-align: center;">
+                <div class="exp-stat">
+                    <div class="exp-icon" style="width: 80px; height: 80px; background: rgba(255,193,7,0.15); border: 2px solid var(--accent-yellow); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1rem; font-size: 2rem; color: var(--accent-yellow);">
+                        <i class="fas fa-calendar-alt"></i>
+                    </div>
+                    <h3 style="font-family: var(--font-heading); font-size: 3rem; color: var(--accent-yellow); margin-bottom: 0.5rem;">8+</h3>
+                    <p style="font-size: 1rem; opacity: 0.9;">Years in Business</p>
+                </div>
+                
+                <div class="exp-stat">
+                    <div class="exp-icon" style="width: 80px; height: 80px; background: rgba(255,193,7,0.15); border: 2px solid var(--accent-yellow); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1rem; font-size: 2rem; color: var(--accent-yellow);">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3 style="font-family: var(--font-heading); font-size: 3rem; color: var(--accent-yellow); margin-bottom: 0.5rem;">500+</h3>
+                    <p style="font-size: 1rem; opacity: 0.9;">Trained Security Personnel</p>
+                </div>
+                
+                <div class="exp-stat">
+                    <div class="exp-icon" style="width: 80px; height: 80px; background: rgba(255,193,7,0.15); border: 2px solid var(--accent-yellow); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1rem; font-size: 2rem; color: var(--accent-yellow);">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h3 style="font-family: var(--font-heading); font-size: 3rem; color: var(--accent-yellow); margin-bottom: 0.5rem;">200+</h3>
+                    <p style="font-size: 1rem; opacity: 0.9;">Satisfied Clients</p>
+                </div>
+                
+                <div class="exp-stat">
+                    <div class="exp-icon" style="width: 80px; height: 80px; background: rgba(255,193,7,0.15); border: 2px solid var(--accent-yellow); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1rem; font-size: 2rem; color: var(--accent-yellow);">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <h3 style="font-family: var(--font-heading); font-size: 3rem; color: var(--accent-yellow); margin-bottom: 0.5rem;">500+</h3>
+                    <p style="font-size: 1rem; opacity: 0.9;">CCTV Installations</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ==================== TRAINED MANPOWER SECTION ==================== -->
+    <section class="about-section">
+        <div class="container">
+            <div class="about-grid">
+                <!-- Image -->
+                <div class="about-intro-image">
+                    <div class="image-wrapper">
+                        <!-- Training Image - Replace with actual training/team image -->
+                        <img src="images/logo.png" alt="Security Training Program" class="about-company-img">
+                    </div>
+                </div>
+                
+                <!-- Content -->
+                <div class="about-intro-content">
+                    <div class="section-tag">
+                        <span>Our Team</span>
+                    </div>
+                    <h2 class="section-title">Trained <span>Manpower</span> & Professionalism</h2>
+                    <p class="intro-text">
+                        The backbone of our security services is our team of highly trained, disciplined, and 
+                        professional security personnel. We believe that a security guard is much more than 
+                        just a person in uniform – they are the first line of defense and the face of safety.
+                    </p>
+                    
+                    <h4 style="font-weight: 600; color: var(--primary-dark); margin: 1.5rem 0 1rem;">Our Training Program Includes:</h4>
+                    
+                    <div class="training-list" style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+                        <div class="training-item" style="display: flex; align-items: flex-start; gap: 0.75rem;">
+                            <i class="fas fa-check-circle" style="color: var(--success); margin-top: 3px;"></i>
+                            <div>
+                                <strong style="color: var(--primary-dark);">Physical Fitness Training</strong>
+                                <p style="font-size: 0.875rem; color: var(--text-light); margin: 0;">Regular drills and exercises</p>
+                            </div>
+                        </div>
+                        
+                        
+                        
+                        <div class="training-item" style="display: flex; align-items: flex-start; gap: 0.75rem;">
+                            <i class="fas fa-check-circle" style="color: var(--success); margin-top: 3px;"></i>
+                            <div>
+                                <strong style="color: var(--primary-dark);">Communication Skills</strong>
+                                <p style="font-size: 0.875rem; color: var(--text-light); margin: 0;">Professional interaction</p>
+                            </div>
+                        </div>
+                        
+                        <div class="training-item" style="display: flex; align-items: flex-start; gap: 0.75rem;">
+                            <i class="fas fa-check-circle" style="color: var(--success); margin-top: 3px;"></i>
+                            <div>
+                                <strong style="color: var(--primary-dark);">Surveillance Techniques</strong>
+                                <p style="font-size: 0.875rem; color: var(--text-light); margin: 0;">Modern monitoring methods</p>
+                            </div>
+                        </div>
+                        
+                        <div class="training-item" style="display: flex; align-items: flex-start; gap: 0.75rem;">
+                            <i class="fas fa-check-circle" style="color: var(--success); margin-top: 3px;"></i>
+                            <div>
+                                <strong style="color: var(--primary-dark);">First Aid & Safety</strong>
+                                <p style="font-size: 0.875rem; color: var(--text-light); margin: 0;">Basic medical response</p>
+                            </div>
+                        </div>
+                        
+                        <div class="training-item" style="display: flex; align-items: flex-start; gap: 0.75rem;">
+                            <i class="fas fa-check-circle" style="color: var(--success); margin-top: 3px;"></i>
+                            <div>
+                                <strong style="color: var(--primary-dark);">Legal Awareness</strong>
+                                <p style="font-size: 0.875rem; color: var(--text-light); margin: 0;">Rights & responsibilities</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <p style="margin-top: 1.5rem; padding: 1rem; background: var(--light-gray); border-left: 4px solid var(--accent-yellow); border-radius: 0 8px 8px 0;">
+                        <strong>Note:</strong> Every security personnel deployed by us undergoes thorough 
+                        <strong>background verification</strong> and <strong>police clearance</strong> to ensure 
+                        complete reliability and trustworthiness.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ==================== COMPLIANCE & DISCIPLINE ==================== -->
+    <section class="values-section" style="background: var(--light-gray); padding: 5rem 0;">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-tag">
+                    <span>Our Values</span>
+                </div>
+                <h2 class="section-title">Compliance & <span>Discipline</span> Focus</h2>
+                <p class="section-subtitle">
+                    The core principles that guide every aspect of our operations
+                </p>
+            </div>
+            
+            <div class="values-grid">
+                <div class="value-item">
+                    <div class="value-icon">
+                        <i class="fas fa-balance-scale"></i>
+                    </div>
+                    <h4>Legal Compliance</h4>
+                    <p>Strict adherence to all statutory requirements, labor laws, and security regulations</p>
+                </div>
+                
+                <div class="value-item">
+                    <div class="value-icon">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <h4>Professionalism</h4>
+                    <p>Maintaining highest standards of conduct, appearance, and service delivery</p>
+                </div>
+                
+                <div class="value-item">
+                    <div class="value-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h4>Punctuality</h4>
+                    <p>Timely reporting, shift changes, and reliable attendance at all times</p>
+                </div>
+                
+                <div class="value-item">
+                    <div class="value-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h4>Integrity</h4>
+                    <p>Honest, transparent operations with zero tolerance for misconduct</p>
+                </div>
+                
+                <div class="value-item">
+                    <div class="value-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h4>Alertness</h4>
+                    <p>Constant vigilance and awareness to identify and prevent threats</p>
+                </div>
+                
+                <div class="value-item">
+                    <div class="value-icon">
+                        <i class="fas fa-hands-helping"></i>
+                    </div>
+                    <h4>Respect</h4>
+                    <p>Treating everyone with dignity and maintaining courteous behavior</p>
+                </div>
+                
+                <div class="value-item">
+                    <div class="value-icon">
+                        <i class="fas fa-file-alt"></i>
+                    </div>
+                    <h4>Documentation</h4>
+                    <p>Proper record keeping, incident reporting, and transparent communication</p>
+                </div>
+                
+                <div class="value-item">
+                    <div class="value-icon">
+                        <i class="fas fa-sync-alt"></i>
+                    </div>
+                    <h4>Continuous Improvement</h4>
+                    <p>Regular training updates and adoption of best practices</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ==================== OUR CERTIFICATIONS ==================== -->
+    <section class="about-section">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-tag">
+                    <span>Credentials</span>
+                </div>
+                <h2 class="section-title">Licenses & <span>Certifications</span></h2>
+                <p class="section-subtitle">
+                    We operate with all necessary legal approvals and industry certifications
+                </p>
+            </div>
+            
+            <div class="certifications-grid" style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem;">
+                <div class="cert-item" style="text-align: center; padding: 2rem; background: white; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); transition: 0.3s;">
+                    <div style="width: 80px; height: 80px; margin: 0 auto 1rem; background: var(--gradient-primary); border-radius: 50%; display: flex; align-items: center; justify-content: center;">
+                        <i class="fas fa-certificate" style="font-size: 2rem; color: var(--accent-yellow);"></i>
+                    </div>
+                    <h4 style="color: var(--primary-dark); margin-bottom: 0.5rem;">PSARA Licensed (under Process)</h4>
+                    <p style="font-size: 0.875rem; color: var(--text-light);">Private Security Agencies Regulation Act</p>
+                </div>
+                
+                <div class="cert-item" style="text-align: center; padding: 2rem; background: white; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); transition: 0.3s;">
+                    <div style="width: 80px; height: 80px; margin: 0 auto 1rem; background: var(--gradient-primary); border-radius: 50%; display: flex; align-items: center; justify-content: center;">
+                        <i class="fas fa-building" style="font-size: 2rem; color: var(--accent-yellow);"></i>
+                    </div>
+                    <h4 style="color: var(--primary-dark); margin-bottom: 0.5rem;">Registered Company</h4>
+                    <p style="font-size: 0.875rem; color: var(--text-light);">Government Registered Entity</p>
+                </div>
+                
+                <div class="cert-item" style="text-align: center; padding: 2rem; background: white; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); transition: 0.3s;">
+                    <div style="width: 80px; height: 80px; margin: 0 auto 1rem; background: var(--gradient-primary); border-radius: 50%; display: flex; align-items: center; justify-content: center;">
+                        <i class="fas fa-file-invoice" style="font-size: 2rem; color: var(--accent-yellow);"></i>
+                    </div>
+                    <h4 style="color: var(--primary-dark); margin-bottom: 0.5rem;">GST Registered</h4>
+                    <p style="font-size: 0.875rem; color: var(--text-light);">Tax Compliant Business</p>
+                </div>
+                
+                <div class="cert-item" style="text-align: center; padding: 2rem; background: white; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); transition: 0.3s;">
+                    <div style="width: 80px; height: 80px; margin: 0 auto 1rem; background: var(--gradient-primary); border-radius: 50%; display: flex; align-items: center; justify-content: center;">
+                        <i class="fas fa-award" style="font-size: 2rem; color: var(--accent-yellow);"></i>
+                    </div>
+                    <h4 style="color: var(--primary-dark); margin-bottom: 0.5rem;">ISO Standards</h4>
+                    <p style="font-size: 0.875rem; color: var(--text-light);">Quality Management Practices</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ==================== CTA SECTION ==================== -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Partner with Us?</h2>
+                <p>Let's discuss how we can protect what matters most to you</p>
+                <div class="cta-buttons">
+                    <a href="contact.html" class="btn btn-primary">
+                        <i class="fas fa-file-alt"></i> Contact Us Today
+                    </a>
+                    <a href="tel:+918899254163" class="btn btn-outline-light">
+                        <i class="fas fa-phone-alt"></i> +91 88992 54163
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="container">
+                <div class="footer-grid">
+                    <!-- Footer About -->
+                    <div class="footer-col">
+                        <!-- Footer Logo with Image -->
+                        <div class="footer-logo">
+                            <img src="images/logo.png" alt="Suraksha Logo" class="footer-logo-img">
+                            <div class="logo-text">
+                                <span class="logo-main">Suraksha</span>
+                                <span class="logo-sub">Security Services</span>
+                            </div>
+                        </div>
+                        <p class="footer-about">
+                            Professional security guards, surveillance & CCTV installation services 
+                            in Jammu & Kashmir. Your trusted partner for complete security solutions.
+                        </p>
+                        <div class="footer-social">
+                            <a href="https://www.instagram.com/surakshss2024?igsh=cTE2YmU5dm90cDJu&utm_source=qr" target="_blank" aria-label="Instagram">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="https://wa.me/918899254163" target="_blank" aria-label="WhatsApp">
+                                <i class="fab fa-whatsapp"></i>
+                            </a>
+                            <a href="mailto:surakshass2024@gmail.com" aria-label="Email">
+                                <i class="fas fa-envelope"></i>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <!-- Quick Links -->
+                    <div class="footer-col">
+                        <h3>Quick Links</h3>
+                        <ul class="footer-links">
+                            <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+                            <li><a href="about.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+                            <li><a href="services.html"><i class="fas fa-chevron-right"></i> Services</a></li>
+                            <li><a href="cctv.html"><i class="fas fa-chevron-right"></i> CCTV Solutions</a></li>
+                            <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact Us</a></li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Services -->
+                    <div class="footer-col">
+                        <h3>Our Services</h3>
+                        <ul class="footer-links">
+                            <li><a href="services.html#security-guards"><i class="fas fa-chevron-right"></i> Security Guards</a></li>
+                            <li><a href="services.html#bouncers"><i class="fas fa-chevron-right"></i> Bouncers</a></li>
+                            <li><a href="services.html#corporate"><i class="fas fa-chevron-right"></i> Corporate Security</a></li>
+                            <li><a href="cctv.html"><i class="fas fa-chevron-right"></i> CCTV Installation</a></li>
+                            <li><a href="cctv.html#amc"><i class="fas fa-chevron-right"></i> AMC Services</a></li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Contact Info -->
+                    <div class="footer-col">
+                        <h3>Contact Us</h3>
+                        <ul class="footer-contact">
+                            <li>
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>Near Hotel Sai Sehyog, Opposite Fire Station, Gangyal, Jammu, J&K 180010</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-phone-alt"></i>
+                                <span>
+                                    <a href="tel:+918899254163">+91 88992 54163</a><br>
+                                    <a href="tel:+917006341842">+91 70063 41842</a>
+                                </span>
+                            </li>
+                            <li>
+                                <i class="fas fa-envelope"></i>
+                                <span>
+                                    <a href="mailto:surakshass2024@gmail.com">surakshass2024@gmail.com</a><br>
+                                    <a href="mailto:sumeetkumar@surakshasecurity.in">sumeetkumar@surakshasecurity.in</a>
+                                </span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="footer-bottom-content">
+                    <p>&copy; <span class="current-year">2026</span> Suraksha Security Services. All Rights Reserved.</p>
+                    <p>Designed with <i class="fas fa-heart"></i> for Your Security</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- ==================== WHATSAPP FLOATING BUTTON ==================== -->
+    <a href="https://wa.me/918899254163?text=Hello! I'm interested in your security services. Please share more details." 
+       class="whatsapp-float" 
+       target="_blank" 
+       aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+        <span class="whatsapp-tooltip">Chat with us!</span>
+    </a>
+    
+    <!-- ==================== BACK TO TOP BUTTON ==================== -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to Top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+    
+    <!-- ==================== JAVASCRIPT ==================== -->
+    <script src="js/main.js"></script>
+</body>
+</html>
